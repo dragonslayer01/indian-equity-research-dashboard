@@ -1,7 +1,7 @@
 {
   "analysis_date": "2026-10-18",
-  "data_cutoff_date": "2026-11-13",
-  "price_date": "2026-11-13",
+  "data_cutoff_date": "2026-11-20",
+  "price_date": "2026-11-20",
   "return_type": "price_return_split_bonus_adjusted_dividends_excluded",
   "currency": "INR",
   "benchmarks": [
