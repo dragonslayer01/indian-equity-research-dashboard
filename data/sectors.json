@@ -4,7 +4,7 @@
       "id": "banks",
       "name": "Banks",
       "stance": "OW",
-      "attractiveness_score": 72.7,
+      "attractiveness_score": 72.0,
       "factor_scores": {
         "demand": 8,
         "earnings_growth": 8,
@@ -15,21 +15,21 @@
         "policy": 7,
         "competitive_structure": 7,
         "capital_cycle": 7,
-        "price_momentum": 8,
+        "price_momentum": 7,
         "macro_sensitivity": 7,
         "downside_risk": 7
       },
       "representative_index": "^NSEBANK",
       "performance": {
-        "1D": 1.3323,
-        "1W": 1.7098,
-        "1M": 14.6747,
-        "3M": 11.7642,
-        "6M": 17.6572,
-        "1Y": 8.1467,
-        "YTD": 7.3808,
-        "3Y_cagr": 11.356,
-        "5Y_cagr": 12.1093
+        "1D": 1.0699,
+        "1W": 0.6771,
+        "1M": 6.1858,
+        "3M": 14.0379,
+        "6M": 13.6199,
+        "1Y": 9.0239,
+        "YTD": 8.1079,
+        "3Y_cagr": 10.9084,
+        "5Y_cagr": 11.7057
       },
       "thesis": [
         "Our analysis: firm domestic activity supports credit demand, while large diversified banks retain funding and risk-management advantages.",
@@ -44,8 +44,8 @@
           "Deposit competition or unsecured stress weakens margins and asset quality."
         ]
       },
-      "price": 64118.75,
-      "price_date": "2026-12-04",
+      "price": 64552.8984375,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -67,7 +67,7 @@
       "id": "it",
       "name": "Information Technology",
       "stance": "Neutral",
-      "attractiveness_score": 62.2,
+      "attractiveness_score": 65.0,
       "factor_scores": {
         "demand": 5,
         "earnings_growth": 5,
@@ -78,21 +78,21 @@
         "policy": 5,
         "competitive_structure": 8,
         "capital_cycle": 8,
-        "price_momentum": 4,
+        "price_momentum": 8,
         "macro_sensitivity": 5,
         "downside_risk": 8
       },
       "representative_index": "^CNXIT",
       "performance": {
-        "1D": 1.9412,
-        "1W": 0.5061,
-        "1M": 2.6885,
-        "3M": 7.2609,
-        "6M": 13.4904,
-        "1Y": -14.1718,
-        "YTD": -13.7474,
-        "3Y_cagr": 0.2629,
-        "5Y_cagr": -1.6867
+        "1D": -0.8797,
+        "1W": 3.8505,
+        "1M": 5.8709,
+        "3M": 18.2223,
+        "6M": 23.0103,
+        "1Y": -10.2511,
+        "YTD": -10.4262,
+        "3Y_cagr": 0.6691,
+        "5Y_cagr": -0.9918
       },
       "thesis": [
         "Our analysis: sector balance sheets and cash generation are strong, but global discretionary demand visibility remains uneven.",
@@ -107,8 +107,8 @@
           "Pricing pressure and automation reduce labor-arbitrage growth before new demand scales."
         ]
       },
-      "price": 32923.8984375,
-      "price_date": "2026-12-04",
+      "price": 34191.6484375,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -130,7 +130,7 @@
       "id": "auto",
       "name": "Automobiles",
       "stance": "Neutral",
-      "attractiveness_score": 57.6,
+      "attractiveness_score": 58.3,
       "factor_scores": {
         "demand": 6,
         "earnings_growth": 6,
@@ -141,21 +141,21 @@
         "policy": 6,
         "competitive_structure": 7,
         "capital_cycle": 6,
-        "price_momentum": 3,
+        "price_momentum": 4,
         "macro_sensitivity": 5,
         "downside_risk": 6
       },
       "representative_index": "^CNXAUTO",
       "performance": {
-        "1D": -0.6214,
-        "1W": -0.8716,
-        "1M": 5.4681,
-        "3M": 0.8776,
-        "6M": 6.8339,
-        "1Y": 0.7983,
-        "YTD": -0.8354,
-        "3Y_cagr": 16.4787,
-        "5Y_cagr": 20.9653
+        "1D": 1.6449,
+        "1W": 2.6696,
+        "1M": 0.6207,
+        "3M": 5.1122,
+        "6M": 9.1523,
+        "1Y": 3.7575,
+        "YTD": 1.8118,
+        "3Y_cagr": 17.1427,
+        "5Y_cagr": 20.9582
       },
       "thesis": [
         "Our analysis: premiumization and product cycles support leaders, while affordability and financing costs constrain mass demand.",
@@ -170,8 +170,8 @@
           "Affordability pressure, discounting or transition spending dilute returns."
         ]
       },
-      "price": 27954.099609375,
-      "price_date": "2026-12-04",
+      "price": 28700.349609375,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -211,15 +211,15 @@
       },
       "representative_index": "^CNXFMCG",
       "performance": {
-        "1D": 0.838,
-        "1W": -0.0048,
-        "1M": 6.3679,
-        "3M": 7.2285,
-        "6M": 1.8791,
-        "1Y": -10.8663,
-        "YTD": -11.2942,
-        "3Y_cagr": -3.1899,
-        "5Y_cagr": 5.5843
+        "1D": 0.2364,
+        "1W": -0.1216,
+        "1M": 4.1572,
+        "3M": 9.0925,
+        "6M": 0.6608,
+        "1Y": -10.0136,
+        "YTD": -11.4021,
+        "3Y_cagr": -3.0735,
+        "5Y_cagr": 5.1737
       },
       "thesis": [
         "Our analysis: strong franchises offer balance-sheet resilience and pricing power in a volatile macro environment.",
@@ -234,8 +234,8 @@
           "Food inflation persists and price increases weaken volumes."
         ]
       },
-      "price": 49210.1015625,
-      "price_date": "2026-12-04",
+      "price": 49150.25,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -275,15 +275,15 @@
       },
       "representative_index": "^CNXPHARMA",
       "performance": {
-        "1D": -0.1681,
-        "1W": 2.9924,
-        "1M": 9.1723,
-        "3M": 12.699,
-        "6M": 23.0637,
-        "1Y": 29.9735,
-        "YTD": 31.3194,
-        "3Y_cagr": 22.5059,
-        "5Y_cagr": 17.2811
+        "1D": -0.1142,
+        "1W": 1.2865,
+        "1M": 5.0319,
+        "3M": 13.9152,
+        "6M": 23.9721,
+        "1Y": 32.6597,
+        "YTD": 33.0088,
+        "3Y_cagr": 23.5088,
+        "5Y_cagr": 17.5773
       },
       "thesis": [
         "Our analysis: diversified healthcare demand and exporter characteristics provide defensive growth and currency diversification.",
@@ -298,8 +298,8 @@
           "Regulatory actions or price erosion offset operating leverage."
         ]
       },
-      "price": 29840.55078125,
-      "price_date": "2026-12-04",
+      "price": 30224.44921875,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -338,15 +338,15 @@
       },
       "representative_index": "^CNXMETAL",
       "performance": {
-        "1D": -0.1911,
-        "1W": -0.6466,
-        "1M": -5.4838,
-        "3M": -11.3854,
-        "6M": -10.7434,
-        "1Y": 14.8932,
-        "YTD": 5.6731,
-        "3Y_cagr": 17.8861,
-        "5Y_cagr": 16.9502
+        "1D": -0.8736,
+        "1W": -1.3469,
+        "1M": -8.9464,
+        "3M": -10.4377,
+        "6M": -9.4305,
+        "1Y": 13.3965,
+        "YTD": 4.2498,
+        "3Y_cagr": 16.0947,
+        "5Y_cagr": 15.5142
       },
       "thesis": [
         "Our analysis: earnings remain highly sensitive to global demand, commodity prices and supply responses.",
@@ -361,8 +361,8 @@
           "Global slowdown or new capacity drives price and margin compression."
         ]
       },
-      "price": 11801.2001953125,
-      "price_date": "2026-12-04",
+      "price": 11642.25,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -402,15 +402,15 @@
       },
       "representative_index": "^CNXENERGY",
       "performance": {
-        "1D": -0.6147,
-        "1W": 0.2517,
-        "1M": -0.1373,
-        "3M": -2.7317,
-        "6M": -8.2242,
-        "1Y": 5.8362,
-        "YTD": 4.8189,
-        "3Y_cagr": 6.8752,
-        "5Y_cagr": 9.7422
+        "1D": -0.0868,
+        "1W": -0.88,
+        "1M": -2.253,
+        "3M": -3.2505,
+        "6M": -6.4782,
+        "1Y": 5.6116,
+        "YTD": 3.8965,
+        "3Y_cagr": 4.6498,
+        "5Y_cagr": 9.3876
       },
       "thesis": [
         "Our analysis: regulated utilities offer visibility while upstream and refining earnings remain commodity- and policy-sensitive.",
@@ -425,8 +425,8 @@
           "Commodity volatility, policy intervention or low-return capex erodes cash generation."
         ]
       },
-      "price": 37027.94921875,
-      "price_date": "2026-12-04",
+      "price": 36702.1015625,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -489,8 +489,8 @@
           "Funding spreads or unsecured stress expose aggressive underwriting."
         ]
       },
-      "price": 30532.650390625,
-      "price_date": "2026-12-04",
+      "price": 30698.650390625,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -530,15 +530,15 @@
       },
       "representative_index": "^CNXINFRA",
       "performance": {
-        "1D": -0.4416,
-        "1W": -1.1408,
-        "1M": 1.1468,
-        "3M": 2.4609,
-        "6M": 2.6344,
-        "1Y": -0.8109,
-        "YTD": -1.9987,
-        "3Y_cagr": 11.3662,
-        "5Y_cagr": 13.5226
+        "1D": 0.6787,
+        "1W": -0.5221,
+        "1M": -1.8381,
+        "3M": 3.2808,
+        "6M": 1.4957,
+        "1Y": -0.6917,
+        "YTD": -2.5103,
+        "3Y_cagr": 10.2679,
+        "5Y_cagr": 13.0163
       },
       "thesis": [
         "Reported budget policy sustains a large public-capex envelope; our analysis favors firms with execution capacity and order quality.",
@@ -553,8 +553,8 @@
           "Project delays, working-capital stress or margin dilution disappoint elevated expectations."
         ]
       },
-      "price": 9424.150390625,
-      "price_date": "2026-12-04",
+      "price": 9374.9501953125,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
@@ -577,7 +577,7 @@
       "id": "realty_consumer_disc",
       "name": "Realty and Consumer Discretionary",
       "stance": "Neutral",
-      "attractiveness_score": 56.7,
+      "attractiveness_score": 57.4,
       "factor_scores": {
         "demand": 6,
         "earnings_growth": 6,
@@ -588,21 +588,21 @@
         "policy": 5,
         "competitive_structure": 7,
         "capital_cycle": 6,
-        "price_momentum": 6,
+        "price_momentum": 7,
         "macro_sensitivity": 4,
         "downside_risk": 5
       },
       "representative_index": "^CNXREALTY",
       "performance": {
-        "1D": 0.1048,
-        "1W": -0.4276,
-        "1M": 10.3363,
-        "3M": 5.1713,
-        "6M": 24.1839,
-        "1Y": 7.2745,
-        "YTD": 8.759,
-        "3Y_cagr": 8.9767,
-        "5Y_cagr": 13.9764
+        "1D": 1.1271,
+        "1W": -0.8692,
+        "1M": 5.884,
+        "3M": 11.5557,
+        "6M": 22.9925,
+        "1Y": 8.4001,
+        "YTD": 7.8137,
+        "3Y_cagr": 8.3089,
+        "5Y_cagr": 12.7475
       },
       "thesis": [
         "Our analysis: premium formal-sector demand remains an opportunity, but affordability and rates constrain broad-based upside.",
@@ -617,8 +617,8 @@
           "Affordability weakens, inventory rises or competitive intensity increases."
         ]
       },
-      "price": 954.8499755859375,
-      "price_date": "2026-12-04",
+      "price": 946.5499877929688,
+      "price_date": "2026-12-11",
       "source": "Yahoo Finance (index)",
       "weights": {
         "demand": 12,
