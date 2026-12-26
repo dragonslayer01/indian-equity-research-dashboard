@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-25",
   "benchmark": "Nifty 50",
   "methodology_notes": [
     "Relative return = entity absolute return minus benchmark return for the same horizon.",
@@ -11,29 +11,29 @@
     "Nifty 50": {
       "ticker": "^NSEI",
       "performance": {
-        "1D": 0.2662,
-        "1W": -0.7455,
-        "1M": 1.9843,
-        "3M": 10.2035,
-        "6M": 7.1438,
-        "1Y": -0.337,
-        "YTD": -1.5987,
-        "3Y_cagr": 6.3004,
-        "5Y_cagr": 8.6561
+        "1D": -0.9622,
+        "1W": -1.4803,
+        "1M": -0.2732,
+        "3M": 9.6141,
+        "6M": 5.0898,
+        "1Y": -3.2962,
+        "YTD": -3.3127,
+        "3Y_cagr": 5.783,
+        "5Y_cagr": 8.2561
       }
     },
     "Nifty 500": {
       "ticker": "^CRSLDX",
       "performance": {
-        "1D": 0.3847,
-        "1W": -0.4342,
-        "1M": 2.0812,
-        "3M": 5.6106,
-        "6M": 4.225,
-        "1Y": 2.6842,
-        "YTD": 1.0494,
-        "3Y_cagr": 7.9855,
-        "5Y_cagr": 10.4487
+        "1D": -0.897,
+        "1W": -1.5212,
+        "1M": -0.3541,
+        "3M": 4.9283,
+        "6M": 2.3811,
+        "1Y": -0.7807,
+        "YTD": -0.8692,
+        "3Y_cagr": 7.4727,
+        "5Y_cagr": 10.0445
       }
     }
   },
@@ -41,20 +41,20 @@
     "banks": {
       "name": "Banks",
       "rel_nifty50": {
-        "1M": 1.0315,
-        "3M": 3.1944,
-        "YTD": 8.6293,
-        "1Y": 8.8186
+        "1M": 0.8991,
+        "3M": 3.984,
+        "YTD": 8.7816,
+        "1Y": 9.7059
       },
       "rel_nifty500": {
-        "1M": 0.9346,
-        "3M": 7.7873,
-        "YTD": 5.9812,
-        "1Y": 5.7974
+        "1M": 0.98,
+        "3M": 8.6698,
+        "YTD": 6.3381,
+        "1Y": 7.1904
       },
       "momentum_label": "outperforming",
       "breadth_1m": 44.4,
-      "breadth_3m": 50.0,
+      "breadth_3m": 44.4,
       "price_momentum_factor": 7,
       "attractiveness_score_before": 72.0,
       "attractiveness_score_after": 72.0
@@ -62,103 +62,103 @@
     "it": {
       "name": "Information Technology",
       "rel_nifty50": {
-        "1M": 2.5912,
-        "3M": 3.0982,
-        "YTD": -12.7544,
-        "1Y": -15.04
+        "1M": -0.5692,
+        "3M": 2.3454,
+        "YTD": -13.9489,
+        "1Y": -15.6707
       },
       "rel_nifty500": {
-        "1M": 2.4943,
-        "3M": 7.6911,
-        "YTD": -15.4025,
-        "1Y": -18.0612
+        "1M": -0.4883,
+        "3M": 7.0312,
+        "YTD": -16.3924,
+        "1Y": -18.1862
       },
-      "momentum_label": "outperforming",
-      "breadth_1m": 66.7,
+      "momentum_label": "mixed",
+      "breadth_1m": 41.7,
       "breadth_3m": 58.3,
-      "price_momentum_factor": 7,
-      "attractiveness_score_before": 65.0,
-      "attractiveness_score_after": 64.3
+      "price_momentum_factor": 6,
+      "attractiveness_score_before": 64.3,
+      "attractiveness_score_after": 63.6
     },
     "auto": {
       "name": "Automobiles",
       "rel_nifty50": {
-        "1M": 1.6719,
-        "3M": -5.5312,
-        "YTD": 2.3328,
-        "1Y": 4.2703
+        "1M": -1.7259,
+        "3M": -5.1583,
+        "YTD": 2.3604,
+        "1Y": 3.4235
       },
       "rel_nifty500": {
-        "1M": 1.575,
-        "3M": -0.9383,
-        "YTD": -0.3153,
-        "1Y": 1.2491
+        "1M": -1.645,
+        "3M": -0.4725,
+        "YTD": -0.0831,
+        "1Y": 0.908
       },
-      "momentum_label": "mixed",
-      "breadth_1m": 58.3,
+      "momentum_label": "underperforming",
+      "breadth_1m": 33.3,
       "breadth_3m": 33.3,
-      "price_momentum_factor": 5,
-      "attractiveness_score_before": 58.3,
-      "attractiveness_score_after": 59.0
+      "price_momentum_factor": 4,
+      "attractiveness_score_before": 59.0,
+      "attractiveness_score_after": 58.3
     },
     "fmcg": {
       "name": "FMCG",
       "rel_nifty50": {
-        "1M": 1.2422,
-        "3M": -2.204,
-        "YTD": -9.887,
-        "1Y": -9.6408
+        "1M": -1.2542,
+        "3M": -5.647,
+        "YTD": -10.9296,
+        "1Y": -10.383
       },
       "rel_nifty500": {
-        "1M": 1.1453,
-        "3M": 2.3889,
-        "YTD": -12.5351,
-        "1Y": -12.662
+        "1M": -1.1733,
+        "3M": -0.9612,
+        "YTD": -13.3731,
+        "1Y": -12.8985
       },
-      "momentum_label": "mixed",
-      "breadth_1m": 58.3,
+      "momentum_label": "underperforming",
+      "breadth_1m": 25.0,
       "breadth_3m": 33.3,
-      "price_momentum_factor": 5,
+      "price_momentum_factor": 4,
       "attractiveness_score_before": 67.1,
-      "attractiveness_score_after": 67.1
+      "attractiveness_score_after": 66.4
     },
     "pharma": {
       "name": "Pharmaceuticals and Healthcare",
       "rel_nifty50": {
-        "1M": 10.4034,
-        "3M": 8.4554,
-        "YTD": 41.0741,
-        "1Y": 40.8391
+        "1M": 11.5421,
+        "3M": 6.8425,
+        "YTD": 41.8323,
+        "1Y": 41.6103
       },
       "rel_nifty500": {
-        "1M": 10.3065,
-        "3M": 13.0483,
-        "YTD": 38.426,
-        "1Y": 37.8179
+        "1M": 11.623,
+        "3M": 11.5283,
+        "YTD": 39.3888,
+        "1Y": 39.0948
       },
       "momentum_label": "outperforming",
       "breadth_1m": 91.7,
-      "breadth_3m": 58.3,
+      "breadth_3m": 50.0,
       "price_momentum_factor": 9,
-      "attractiveness_score_before": 70.3,
+      "attractiveness_score_before": 71.7,
       "attractiveness_score_after": 71.7
     },
     "metals": {
       "name": "Metals and Mining",
       "rel_nifty50": {
-        "1M": -6.7633,
-        "3M": -21.0397,
-        "YTD": 5.8122,
-        "1Y": 11.0068
+        "1M": -3.1813,
+        "3M": -22.1199,
+        "YTD": 5.4913,
+        "1Y": 9.5162
       },
       "rel_nifty500": {
-        "1M": -6.8602,
-        "3M": -16.4468,
-        "YTD": 3.1641,
-        "1Y": 7.9856
+        "1M": -3.1004,
+        "3M": -17.4341,
+        "YTD": 3.0478,
+        "1Y": 7.0007
       },
       "momentum_label": "underperforming",
-      "breadth_1m": 25.0,
+      "breadth_1m": 41.7,
       "breadth_3m": 0.0,
       "price_momentum_factor": 2,
       "attractiveness_score_before": 44.2,
@@ -167,23 +167,23 @@
     "energy": {
       "name": "Energy and Utilities",
       "rel_nifty50": {
-        "1M": -3.1015,
-        "3M": -13.3993,
-        "YTD": 5.111,
-        "1Y": 6.4363
+        "1M": -1.3577,
+        "3M": -13.1034,
+        "YTD": 5.3839,
+        "1Y": 6.0379
       },
       "rel_nifty500": {
-        "1M": -3.1984,
-        "3M": -8.8064,
-        "YTD": 2.4629,
-        "1Y": 3.4151
+        "1M": -1.2768,
+        "3M": -8.4176,
+        "YTD": 2.9404,
+        "1Y": 3.5224
       },
       "momentum_label": "underperforming",
-      "breadth_1m": 16.7,
+      "breadth_1m": 33.3,
       "breadth_3m": 8.3,
-      "price_momentum_factor": 2,
+      "price_momentum_factor": 3,
       "attractiveness_score_before": 55.1,
-      "attractiveness_score_after": 55.1
+      "attractiveness_score_after": 55.8
     },
     "financials_nbfc": {
       "name": "Financial Services and NBFC",
@@ -200,8 +200,8 @@
         "1Y": null
       },
       "momentum_label": "unavailable",
-      "breadth_1m": 16.7,
-      "breadth_3m": 0.0,
+      "breadth_1m": 8.3,
+      "breadth_3m": 8.3,
       "price_momentum_factor": null,
       "attractiveness_score_before": 65.2,
       "attractiveness_score_after": 65.2
@@ -209,20 +209,20 @@
     "capital_goods_infra": {
       "name": "Capital Goods and Infrastructure",
       "rel_nifty50": {
-        "1M": -4.0907,
-        "3M": -7.431,
-        "YTD": -1.4539,
-        "1Y": -1.1466
+        "1M": -3.9612,
+        "3M": -7.58,
+        "YTD": -1.7781,
+        "1Y": -1.5085
       },
       "rel_nifty500": {
-        "1M": -4.1876,
-        "3M": -2.8381,
-        "YTD": -4.102,
-        "1Y": -4.1678
+        "1M": -3.8803,
+        "3M": -2.8942,
+        "YTD": -4.2216,
+        "1Y": -4.024
       },
       "momentum_label": "underperforming",
       "breadth_1m": 58.3,
-      "breadth_3m": 16.7,
+      "breadth_3m": 8.3,
       "price_momentum_factor": 3,
       "attractiveness_score_before": 70.1,
       "attractiveness_score_after": 70.1
@@ -230,23 +230,23 @@
     "realty_consumer_disc": {
       "name": "Realty and Consumer Discretionary",
       "rel_nifty50": {
-        "1M": -0.7814,
-        "3M": -0.0756,
-        "YTD": 7.4931,
-        "1Y": 7.1561
+        "1M": -2.4979,
+        "3M": -3.3046,
+        "YTD": 7.6182,
+        "1Y": 6.7532
       },
       "rel_nifty500": {
-        "1M": -0.8783,
-        "3M": 4.5173,
-        "YTD": 4.845,
-        "1Y": 4.1349
+        "1M": -2.417,
+        "3M": 1.3812,
+        "YTD": 5.1747,
+        "1Y": 4.2377
       },
       "momentum_label": "underperforming",
       "breadth_1m": 33.3,
-      "breadth_3m": 41.7,
-      "price_momentum_factor": 5,
-      "attractiveness_score_before": 57.4,
-      "attractiveness_score_after": 56.0
+      "breadth_3m": 33.3,
+      "price_momentum_factor": 4,
+      "attractiveness_score_before": 56.0,
+      "attractiveness_score_after": 55.3
     }
   },
   "companies": {
@@ -254,16 +254,16 @@
       "sector_id": "banks",
       "name": "HDFC Bank",
       "rel_nifty50": {
-        "1M": 6.4671,
-        "3M": 9.6939,
-        "YTD": -9.9737,
-        "1Y": -10.2019
+        "1M": 5.4089,
+        "3M": 8.3445,
+        "YTD": -9.9396,
+        "1Y": -10.4824
       },
       "rel_nifty500": {
-        "1M": 6.3702,
-        "3M": 14.2868,
-        "YTD": -12.6218,
-        "1Y": -13.2231
+        "1M": 5.4898,
+        "3M": 13.0303,
+        "YTD": -12.3831,
+        "1Y": -12.9979
       },
       "momentum_label": "outperforming"
     },
@@ -271,16 +271,16 @@
       "sector_id": "banks",
       "name": "ICICI Bank",
       "rel_nifty50": {
-        "1M": 0.2014,
-        "3M": 12.0088,
-        "YTD": 23.8932,
-        "1Y": 20.9369
+        "1M": 3.0799,
+        "3M": 12.529,
+        "YTD": 25.1363,
+        "1Y": 23.1668
       },
       "rel_nifty500": {
-        "1M": 0.1045,
-        "3M": 16.6017,
-        "YTD": 21.2451,
-        "1Y": 17.9157
+        "1M": 3.1608,
+        "3M": 17.2148,
+        "YTD": 22.6928,
+        "1Y": 20.6513
       },
       "momentum_label": "outperforming"
     },
@@ -288,16 +288,16 @@
       "sector_id": "banks",
       "name": "State Bank of India",
       "rel_nifty50": {
-        "1M": -4.0107,
-        "3M": 1.4207,
-        "YTD": 14.5208,
-        "1Y": 14.0908
+        "1M": -3.3157,
+        "3M": 1.9853,
+        "YTD": 14.2038,
+        "1Y": 15.9955
       },
       "rel_nifty500": {
-        "1M": -4.1076,
-        "3M": 6.0136,
-        "YTD": 11.8727,
-        "1Y": 11.0696
+        "1M": -3.2348,
+        "3M": 6.6711,
+        "YTD": 11.7603,
+        "1Y": 13.48
       },
       "momentum_label": "mixed"
     },
@@ -305,16 +305,16 @@
       "sector_id": "banks",
       "name": "Kotak Mahindra Bank",
       "rel_nifty50": {
-        "1M": 2.3697,
-        "3M": 14.3823,
-        "YTD": 18.584,
-        "1Y": 19.7232
+        "1M": 1.6951,
+        "3M": 16.3118,
+        "YTD": 18.2915,
+        "1Y": 21.1499
       },
       "rel_nifty500": {
-        "1M": 2.2728,
-        "3M": 18.9752,
-        "YTD": 15.9359,
-        "1Y": 16.702
+        "1M": 1.776,
+        "3M": 20.9976,
+        "YTD": 15.848,
+        "1Y": 18.6344
       },
       "momentum_label": "outperforming"
     },
@@ -322,16 +322,16 @@
       "sector_id": "banks",
       "name": "Axis Bank",
       "rel_nifty50": {
-        "1M": 1.3539,
-        "3M": 1.6024,
-        "YTD": 11.878,
-        "1Y": 14.6157
+        "1M": 0.6117,
+        "3M": 7.8153,
+        "YTD": 12.6426,
+        "1Y": 16.9144
       },
       "rel_nifty500": {
-        "1M": 1.257,
-        "3M": 6.1953,
-        "YTD": 9.2299,
-        "1Y": 11.5945
+        "1M": 0.6926,
+        "3M": 12.5011,
+        "YTD": 10.1991,
+        "1Y": 14.3989
       },
       "momentum_label": "outperforming"
     },
@@ -339,33 +339,33 @@
       "sector_id": "banks",
       "name": "IndusInd Bank",
       "rel_nifty50": {
-        "1M": 9.3772,
-        "3M": -5.1171,
-        "YTD": 15.6686,
-        "1Y": 21.9623
+        "1M": 5.6938,
+        "3M": 0.7937,
+        "YTD": 17.3545,
+        "1Y": 23.0061
       },
       "rel_nifty500": {
-        "1M": 9.2803,
-        "3M": -0.5242,
-        "YTD": 13.0205,
-        "1Y": 18.9411
+        "1M": 5.7747,
+        "3M": 5.4795,
+        "YTD": 14.911,
+        "1Y": 20.4906
       },
-      "momentum_label": "mixed"
+      "momentum_label": "outperforming"
     },
     "BANDHANBNK.NS": {
       "sector_id": "banks",
       "name": "Bandhan Bank",
       "rel_nifty50": {
-        "1M": -11.2046,
-        "3M": -21.9864,
-        "YTD": 8.6732,
-        "1Y": 6.5642
+        "1M": -11.0957,
+        "3M": -26.0712,
+        "YTD": 9.2913,
+        "1Y": 7.7177
       },
       "rel_nifty500": {
-        "1M": -11.3015,
-        "3M": -17.3935,
-        "YTD": 6.0251,
-        "1Y": 3.543
+        "1M": -11.0148,
+        "3M": -21.3854,
+        "YTD": 6.8478,
+        "1Y": 5.2022
       },
       "momentum_label": "underperforming"
     },
@@ -373,16 +373,16 @@
       "sector_id": "banks",
       "name": "Federal Bank",
       "rel_nifty50": {
-        "1M": -6.7991,
-        "3M": -7.1231,
-        "YTD": 30.425,
-        "1Y": 29.5759
+        "1M": -4.9241,
+        "3M": -6.0936,
+        "YTD": 31.4254,
+        "1Y": 33.6114
       },
       "rel_nifty500": {
-        "1M": -6.896,
-        "3M": -2.5302,
-        "YTD": 27.7769,
-        "1Y": 26.5547
+        "1M": -4.8432,
+        "3M": -1.4078,
+        "YTD": 28.9819,
+        "1Y": 31.0959
       },
       "momentum_label": "underperforming"
     },
@@ -390,16 +390,16 @@
       "sector_id": "banks",
       "name": "IDFC First Bank",
       "rel_nifty50": {
-        "1M": -3.1729,
-        "3M": -15.3827,
-        "YTD": -3.2372,
-        "1Y": -2.4318
+        "1M": -5.8978,
+        "3M": -13.9479,
+        "YTD": -3.0884,
+        "1Y": -1.5827
       },
       "rel_nifty500": {
-        "1M": -3.2698,
-        "3M": -10.7898,
-        "YTD": -5.8853,
-        "1Y": -5.453
+        "1M": -5.8169,
+        "3M": -9.2621,
+        "YTD": -5.5319,
+        "1Y": -4.0982
       },
       "momentum_label": "underperforming"
     },
@@ -407,16 +407,16 @@
       "sector_id": "banks",
       "name": "AU Small Finance Bank",
       "rel_nifty50": {
-        "1M": -3.8983,
-        "3M": -19.6783,
-        "YTD": -2.5186,
-        "1Y": -2.6347
+        "1M": -2.9296,
+        "3M": -14.4236,
+        "YTD": -1.4349,
+        "1Y": 1.0325
       },
       "rel_nifty500": {
-        "1M": -3.9952,
-        "3M": -15.0854,
-        "YTD": -5.1667,
-        "1Y": -5.6559
+        "1M": -2.8487,
+        "3M": -9.7378,
+        "YTD": -3.8784,
+        "1Y": -1.483
       },
       "momentum_label": "underperforming"
     },
@@ -424,16 +424,16 @@
       "sector_id": "banks",
       "name": "Bank of Baroda",
       "rel_nifty50": {
-        "1M": 8.3982,
-        "3M": 18.7656,
-        "YTD": 2.3468,
-        "1Y": 5.5088
+        "1M": 7.1387,
+        "3M": 16.0795,
+        "YTD": 1.2346,
+        "1Y": 4.6557
       },
       "rel_nifty500": {
-        "1M": 8.3013,
-        "3M": 23.3585,
-        "YTD": -0.3013,
-        "1Y": 2.4876
+        "1M": 7.2196,
+        "3M": 20.7653,
+        "YTD": -1.2089,
+        "1Y": 2.1402
       },
       "momentum_label": "outperforming"
     },
@@ -441,16 +441,16 @@
       "sector_id": "banks",
       "name": "Canara Bank",
       "rel_nifty50": {
-        "1M": -4.8704,
-        "3M": -5.542,
-        "YTD": -14.4088,
-        "1Y": -13.1983
+        "1M": -7.2109,
+        "3M": -11.3298,
+        "YTD": -16.4617,
+        "1Y": -14.0286
       },
       "rel_nifty500": {
-        "1M": -4.9673,
-        "3M": -0.9491,
-        "YTD": -17.0569,
-        "1Y": -16.2195
+        "1M": -7.13,
+        "3M": -6.644,
+        "YTD": -18.9052,
+        "1Y": -16.5441
       },
       "momentum_label": "underperforming"
     },
@@ -458,16 +458,16 @@
       "sector_id": "banks",
       "name": "Punjab National Bank",
       "rel_nifty50": {
-        "1M": -2.566,
-        "3M": 16.5979,
-        "YTD": 21.5761,
-        "1Y": 25.4001
+        "1M": -4.5749,
+        "3M": 12.0474,
+        "YTD": 18.2796,
+        "1Y": 21.1247
       },
       "rel_nifty500": {
-        "1M": -2.6629,
-        "3M": 21.1908,
-        "YTD": 18.928,
-        "1Y": 22.3789
+        "1M": -4.494,
+        "3M": 16.7332,
+        "YTD": 15.8361,
+        "1Y": 18.6092
       },
       "momentum_label": "mixed"
     },
@@ -475,50 +475,50 @@
       "sector_id": "banks",
       "name": "Union Bank of India",
       "rel_nifty50": {
-        "1M": -2.6481,
-        "3M": 6.7539,
-        "YTD": 36.0563,
-        "1Y": 34.2974
+        "1M": -5.3752,
+        "3M": -0.1463,
+        "YTD": 31.22,
+        "1Y": 33.596
       },
       "rel_nifty500": {
-        "1M": -2.745,
-        "3M": 11.3468,
-        "YTD": 33.4082,
-        "1Y": 31.2762
+        "1M": -5.2943,
+        "3M": 4.5395,
+        "YTD": 28.7765,
+        "1Y": 31.0805
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "INDIANB.NS": {
       "sector_id": "banks",
       "name": "Indian Bank",
       "rel_nifty50": {
-        "1M": -3.0142,
-        "3M": 0.2216,
-        "YTD": 12.9787,
-        "1Y": 19.5566
+        "1M": -6.2005,
+        "3M": -4.4816,
+        "YTD": 8.1169,
+        "1Y": 15.571
       },
       "rel_nifty500": {
-        "1M": -3.1111,
-        "3M": 4.8145,
-        "YTD": 10.3306,
-        "1Y": 16.5354
+        "1M": -6.1196,
+        "3M": 0.2042,
+        "YTD": 5.6734,
+        "1Y": 13.0555
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "YESBANK.NS": {
       "sector_id": "banks",
       "name": "Yes Bank",
       "rel_nifty50": {
-        "1M": 3.1062,
-        "3M": -28.4253,
-        "YTD": -11.9425,
-        "1Y": -13.0026
+        "1M": 11.3279,
+        "3M": -21.869,
+        "YTD": -5.0633,
+        "1Y": -5.9246
       },
       "rel_nifty500": {
-        "1M": 3.0093,
-        "3M": -23.8324,
-        "YTD": -14.5906,
-        "1Y": -16.0238
+        "1M": 11.4088,
+        "3M": -17.1832,
+        "YTD": -7.5068,
+        "1Y": -8.4401
       },
       "momentum_label": "mixed"
     },
@@ -526,16 +526,16 @@
       "sector_id": "banks",
       "name": "RBL Bank",
       "rel_nifty50": {
-        "1M": 5.9512,
-        "3M": -9.6385,
-        "YTD": 34.2501,
-        "1Y": 40.337
+        "1M": 5.8641,
+        "3M": -8.9478,
+        "YTD": 35.092,
+        "1Y": 39.1027
       },
       "rel_nifty500": {
-        "1M": 5.8543,
-        "3M": -5.0456,
-        "YTD": 31.602,
-        "1Y": 37.3158
+        "1M": 5.945,
+        "3M": -4.262,
+        "YTD": 32.6485,
+        "1Y": 36.5872
       },
       "momentum_label": "mixed"
     },
@@ -543,16 +543,16 @@
       "sector_id": "banks",
       "name": "Karur Vysya Bank",
       "rel_nifty50": {
-        "1M": -16.3512,
-        "3M": -10.4293,
-        "YTD": 24.6128,
-        "1Y": 34.0415
+        "1M": -19.4352,
+        "3M": -14.7218,
+        "YTD": 17.7893,
+        "1Y": 26.6069
       },
       "rel_nifty500": {
-        "1M": -16.4481,
-        "3M": -5.8364,
-        "YTD": 21.9647,
-        "1Y": 31.0203
+        "1M": -19.3543,
+        "3M": -10.036,
+        "YTD": 15.3458,
+        "1Y": 24.0914
       },
       "momentum_label": "underperforming"
     },
@@ -560,16 +560,16 @@
       "sector_id": "it",
       "name": "Tata Consultancy Services",
       "rel_nifty50": {
-        "1M": 4.7608,
-        "3M": 10.4616,
-        "YTD": -19.7002,
-        "1Y": -22.2429
+        "1M": 0.8789,
+        "3M": 8.9724,
+        "YTD": -20.0033,
+        "1Y": -22.1362
       },
       "rel_nifty500": {
-        "1M": 4.6639,
-        "3M": 15.0545,
-        "YTD": -22.3483,
-        "1Y": -25.2641
+        "1M": 0.9598,
+        "3M": 13.6582,
+        "YTD": -22.4468,
+        "1Y": -24.6517
       },
       "momentum_label": "outperforming"
     },
@@ -577,16 +577,16 @@
       "sector_id": "it",
       "name": "Infosys",
       "rel_nifty50": {
-        "1M": -2.8772,
-        "3M": -5.6857,
-        "YTD": -30.9758,
-        "1Y": -32.1132
+        "1M": -1.5303,
+        "3M": -2.8127,
+        "YTD": -30.2068,
+        "1Y": -31.5661
       },
       "rel_nifty500": {
-        "1M": -2.9741,
-        "3M": -1.0928,
-        "YTD": -33.6239,
-        "1Y": -35.1344
+        "1M": -1.4494,
+        "3M": 1.8731,
+        "YTD": -32.6503,
+        "1Y": -34.0816
       },
       "momentum_label": "underperforming"
     },
@@ -594,16 +594,16 @@
       "sector_id": "it",
       "name": "HCL Technologies",
       "rel_nifty50": {
-        "1M": 5.5564,
-        "3M": 5.5493,
-        "YTD": -9.9278,
-        "1Y": -12.622
+        "1M": 2.4501,
+        "3M": 2.4798,
+        "YTD": -11.4013,
+        "1Y": -13.465
       },
       "rel_nifty500": {
-        "1M": 5.4595,
-        "3M": 10.1422,
-        "YTD": -12.5759,
-        "1Y": -15.6432
+        "1M": 2.531,
+        "3M": 7.1656,
+        "YTD": -13.8448,
+        "1Y": -15.9805
       },
       "momentum_label": "outperforming"
     },
@@ -611,16 +611,16 @@
       "sector_id": "it",
       "name": "Wipro",
       "rel_nifty50": {
-        "1M": -3.1376,
-        "3M": 2.597,
-        "YTD": -28.1937,
-        "1Y": -27.7859
+        "1M": -2.4819,
+        "3M": 1.6851,
+        "YTD": -28.5631,
+        "1Y": -28.7601
       },
       "rel_nifty500": {
-        "1M": -3.2345,
-        "3M": 7.1899,
-        "YTD": -30.8418,
-        "1Y": -30.8071
+        "1M": -2.401,
+        "3M": 6.3709,
+        "YTD": -31.0066,
+        "1Y": -31.2756
       },
       "momentum_label": "mixed"
     },
@@ -628,16 +628,16 @@
       "sector_id": "it",
       "name": "Tech Mahindra",
       "rel_nifty50": {
-        "1M": 7.8214,
-        "3M": 14.8111,
-        "YTD": 21.1235,
-        "1Y": 20.0181
+        "1M": 0.4926,
+        "3M": 5.8363,
+        "YTD": 14.117,
+        "1Y": 12.4841
       },
       "rel_nifty500": {
-        "1M": 7.7245,
-        "3M": 19.404,
-        "YTD": 18.4754,
-        "1Y": 16.9969
+        "1M": 0.5735,
+        "3M": 10.5221,
+        "YTD": 11.6735,
+        "1Y": 9.9686
       },
       "momentum_label": "outperforming"
     },
@@ -645,50 +645,50 @@
       "sector_id": "it",
       "name": "LTIMindtree",
       "rel_nifty50": {
-        "1M": 0.131,
-        "3M": -12.8678,
-        "YTD": -30.3188,
-        "1Y": -33.0305
+        "1M": -2.2654,
+        "3M": -7.8806,
+        "YTD": -29.4753,
+        "1Y": -30.048
       },
       "rel_nifty500": {
-        "1M": 0.0341,
-        "3M": -8.2749,
-        "YTD": -32.9669,
-        "1Y": -36.0517
+        "1M": -2.1845,
+        "3M": -3.1948,
+        "YTD": -31.9188,
+        "1Y": -32.5635
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "PERSISTENT.NS": {
       "sector_id": "it",
       "name": "Persistent Systems",
       "rel_nifty50": {
-        "1M": 7.7818,
-        "3M": 8.5003,
-        "YTD": 3.9306,
-        "1Y": 2.0858
+        "1M": -3.6663,
+        "3M": 4.7501,
+        "YTD": -0.6268,
+        "1Y": -1.7018
       },
       "rel_nifty500": {
-        "1M": 7.6849,
-        "3M": 13.0932,
-        "YTD": 1.2825,
-        "1Y": -0.9354
+        "1M": -3.5854,
+        "3M": 9.4359,
+        "YTD": -3.0703,
+        "1Y": -4.2173
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "COFORGE.NS": {
       "sector_id": "it",
       "name": "Coforge",
       "rel_nifty50": {
-        "1M": 11.7297,
-        "3M": 16.3582,
-        "YTD": 42.3162,
-        "1Y": 25.957
+        "1M": 2.033,
+        "3M": 12.4532,
+        "YTD": 34.9711,
+        "1Y": 28.7494
       },
       "rel_nifty500": {
-        "1M": 11.6328,
-        "3M": 20.9511,
-        "YTD": 39.6681,
-        "1Y": 22.9358
+        "1M": 2.1139,
+        "3M": 17.139,
+        "YTD": 32.5276,
+        "1Y": 26.2339
       },
       "momentum_label": "outperforming"
     },
@@ -696,16 +696,16 @@
       "sector_id": "it",
       "name": "Mphasis",
       "rel_nifty50": {
-        "1M": -2.0844,
-        "3M": -6.1086,
-        "YTD": -13.7446,
-        "1Y": -16.7446
+        "1M": -7.8859,
+        "3M": -8.7779,
+        "YTD": -16.5416,
+        "1Y": -18.3124
       },
       "rel_nifty500": {
-        "1M": -2.1813,
-        "3M": -1.5157,
-        "YTD": -16.3927,
-        "1Y": -19.7658
+        "1M": -7.805,
+        "3M": -4.0921,
+        "YTD": -18.9851,
+        "1Y": -20.8279
       },
       "momentum_label": "underperforming"
     },
@@ -713,33 +713,33 @@
       "sector_id": "it",
       "name": "Tata Elxsi",
       "rel_nifty50": {
-        "1M": 0.468,
-        "3M": 4.8974,
-        "YTD": -26.2532,
-        "1Y": -24.6655
+        "1M": -1.9113,
+        "3M": 7.821,
+        "YTD": -24.944,
+        "1Y": -27.3043
       },
       "rel_nifty500": {
-        "1M": 0.3711,
-        "3M": 9.4903,
-        "YTD": -28.9013,
-        "1Y": -27.6867
+        "1M": -1.8304,
+        "3M": 12.5068,
+        "YTD": -27.3875,
+        "1Y": -29.8198
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "OFSS.NS": {
       "sector_id": "it",
       "name": "Oracle Financial Services Software",
       "rel_nifty50": {
-        "1M": -6.8195,
-        "3M": -30.4273,
-        "YTD": 22.1841,
-        "1Y": 20.5315
+        "1M": -3.086,
+        "3M": -24.0306,
+        "YTD": 24.9387,
+        "1Y": 23.4453
       },
       "rel_nifty500": {
-        "1M": -6.9164,
-        "3M": -25.8344,
-        "YTD": 19.536,
-        "1Y": 17.5103
+        "1M": -3.0051,
+        "3M": -19.3448,
+        "YTD": 22.4952,
+        "1Y": 20.9298
       },
       "momentum_label": "underperforming"
     },
@@ -747,16 +747,16 @@
       "sector_id": "it",
       "name": "KPIT Technologies",
       "rel_nifty50": {
-        "1M": 2.2196,
-        "3M": -11.1511,
-        "YTD": -50.7741,
-        "1Y": -52.268
+        "1M": 4.5548,
+        "3M": -3.5872,
+        "YTD": -49.5759,
+        "1Y": -51.6861
       },
       "rel_nifty500": {
-        "1M": 2.1227,
-        "3M": -6.5582,
-        "YTD": -53.4222,
-        "1Y": -55.2892
+        "1M": 4.6357,
+        "3M": 1.0986,
+        "YTD": -52.0194,
+        "1Y": -54.2016
       },
       "momentum_label": "mixed"
     },
@@ -764,50 +764,50 @@
       "sector_id": "auto",
       "name": "Maruti Suzuki India",
       "rel_nifty50": {
-        "1M": 5.4888,
-        "3M": 1.967,
-        "YTD": -17.1468,
-        "1Y": -16.5226
+        "1M": -5.2871,
+        "3M": 0.7362,
+        "YTD": -17.4977,
+        "1Y": -17.4905
       },
       "rel_nifty500": {
-        "1M": 5.3919,
-        "3M": 6.5599,
-        "YTD": -19.7949,
-        "1Y": -19.5438
+        "1M": -5.2062,
+        "3M": 5.422,
+        "YTD": -19.9412,
+        "1Y": -20.006
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "M&M.NS": {
       "sector_id": "auto",
       "name": "Mahindra & Mahindra",
       "rel_nifty50": {
-        "1M": 1.079,
-        "3M": 3.2303,
-        "YTD": -6.3513,
-        "1Y": -3.137
+        "1M": -1.0286,
+        "3M": 5.7847,
+        "YTD": -5.1691,
+        "1Y": -2.0576
       },
       "rel_nifty500": {
-        "1M": 0.9821,
-        "3M": 7.8232,
-        "YTD": -8.9994,
-        "1Y": -6.1582
+        "1M": -0.9477,
+        "3M": 10.4705,
+        "YTD": -7.6126,
+        "1Y": -4.5731
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "TMPV.NS": {
       "sector_id": "auto",
       "name": "Tata Motors Passenger Vehicles",
       "rel_nifty50": {
-        "1M": -0.1827,
-        "3M": -25.5754,
-        "YTD": -28.4516,
-        "1Y": -25.3137
+        "1M": -3.2982,
+        "3M": -24.9531,
+        "YTD": -28.7374,
+        "1Y": -27.1743
       },
       "rel_nifty500": {
-        "1M": -0.2796,
-        "3M": -20.9825,
-        "YTD": -31.0997,
-        "1Y": -28.3349
+        "1M": -3.2173,
+        "3M": -20.2673,
+        "YTD": -31.1809,
+        "1Y": -29.6898
       },
       "momentum_label": "underperforming"
     },
@@ -815,16 +815,16 @@
       "sector_id": "auto",
       "name": "Bajaj Auto",
       "rel_nifty50": {
-        "1M": -4.0562,
-        "3M": -19.5166,
-        "YTD": 9.8954,
-        "1Y": 17.5491
+        "1M": -2.1509,
+        "3M": -16.9571,
+        "YTD": 11.9651,
+        "1Y": 16.5459
       },
       "rel_nifty500": {
-        "1M": -4.1531,
-        "3M": -14.9237,
-        "YTD": 7.2473,
-        "1Y": 14.5279
+        "1M": -2.07,
+        "3M": -12.2713,
+        "YTD": 9.5216,
+        "1Y": 14.0304
       },
       "momentum_label": "underperforming"
     },
@@ -832,16 +832,16 @@
       "sector_id": "auto",
       "name": "Hero MotoCorp",
       "rel_nifty50": {
-        "1M": -0.3662,
-        "3M": -9.2102,
-        "YTD": -7.0207,
-        "1Y": -6.804
+        "1M": -5.2372,
+        "3M": -10.8603,
+        "YTD": -7.1555,
+        "1Y": -4.9253
       },
       "rel_nifty500": {
-        "1M": -0.4631,
-        "3M": -4.6173,
-        "YTD": -9.6688,
-        "1Y": -9.8252
+        "1M": -5.1563,
+        "3M": -6.1745,
+        "YTD": -9.599,
+        "1Y": -7.4408
       },
       "momentum_label": "underperforming"
     },
@@ -849,16 +849,16 @@
       "sector_id": "auto",
       "name": "Eicher Motors",
       "rel_nifty50": {
-        "1M": 4.7607,
-        "3M": 1.3065,
-        "YTD": 15.3167,
-        "1Y": 17.458
+        "1M": 2.2616,
+        "3M": 3.965,
+        "YTD": 16.7449,
+        "1Y": 17.2791
       },
       "rel_nifty500": {
-        "1M": 4.6638,
-        "3M": 5.8994,
-        "YTD": 12.6686,
-        "1Y": 14.4368
+        "1M": 2.3425,
+        "3M": 8.6508,
+        "YTD": 14.3014,
+        "1Y": 14.7636
       },
       "momentum_label": "outperforming"
     },
@@ -866,16 +866,16 @@
       "sector_id": "auto",
       "name": "TVS Motor Company",
       "rel_nifty50": {
-        "1M": -2.4123,
-        "3M": -5.9123,
-        "YTD": 16.2492,
-        "1Y": 21.4411
+        "1M": -6.0914,
+        "3M": -5.972,
+        "YTD": 15.0563,
+        "1Y": 18.9788
       },
       "rel_nifty500": {
-        "1M": -2.5092,
-        "3M": -1.3194,
-        "YTD": 13.6011,
-        "1Y": 18.4199
+        "1M": -6.0105,
+        "3M": -1.2862,
+        "YTD": 12.6128,
+        "1Y": 16.4633
       },
       "momentum_label": "underperforming"
     },
@@ -883,16 +883,16 @@
       "sector_id": "auto",
       "name": "Ashok Leyland",
       "rel_nifty50": {
-        "1M": -11.7596,
-        "3M": -20.2833,
-        "YTD": -19.1228,
-        "1Y": -14.2343
+        "1M": -11.1887,
+        "3M": -20.288,
+        "YTD": -20.6867,
+        "1Y": -16.5544
       },
       "rel_nifty500": {
-        "1M": -11.8565,
-        "3M": -15.6904,
-        "YTD": -21.7709,
-        "1Y": -17.2555
+        "1M": -11.1078,
+        "3M": -15.6022,
+        "YTD": -23.1302,
+        "1Y": -19.0699
       },
       "momentum_label": "underperforming"
     },
@@ -900,16 +900,16 @@
       "sector_id": "auto",
       "name": "Bharat Forge",
       "rel_nifty50": {
-        "1M": 11.6637,
-        "3M": -12.6346,
-        "YTD": 32.328,
-        "1Y": 36.3512
+        "1M": 7.178,
+        "3M": -17.5184,
+        "YTD": 29.0229,
+        "1Y": 30.2111
       },
       "rel_nifty500": {
-        "1M": 11.5668,
-        "3M": -8.0417,
-        "YTD": 29.6799,
-        "1Y": 33.33
+        "1M": 7.2589,
+        "3M": -12.8326,
+        "YTD": 26.5794,
+        "1Y": 27.6956
       },
       "momentum_label": "mixed"
     },
@@ -917,33 +917,33 @@
       "sector_id": "auto",
       "name": "Samvardhana Motherson International",
       "rel_nifty50": {
-        "1M": 3.6949,
-        "3M": -7.9891,
-        "YTD": 37.2255,
-        "1Y": 42.1808
+        "1M": -0.7886,
+        "3M": -8.691,
+        "YTD": 37.1684,
+        "1Y": 40.5003
       },
       "rel_nifty500": {
-        "1M": 3.598,
-        "3M": -3.3962,
-        "YTD": 34.5774,
-        "1Y": 39.1596
+        "1M": -0.7077,
+        "3M": -4.0052,
+        "YTD": 34.7249,
+        "1Y": 37.9848
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "BOSCHLTD.NS": {
       "sector_id": "auto",
       "name": "Bosch India",
       "rel_nifty50": {
-        "1M": 18.2109,
-        "3M": 15.5412,
-        "YTD": 65.1294,
-        "1Y": 65.7905
+        "1M": 19.1257,
+        "3M": 11.8519,
+        "YTD": 63.7997,
+        "1Y": 63.5393
       },
       "rel_nifty500": {
-        "1M": 18.114,
-        "3M": 20.1341,
-        "YTD": 62.4813,
-        "1Y": 62.7693
+        "1M": 19.2066,
+        "3M": 16.5377,
+        "YTD": 61.3562,
+        "1Y": 61.0238
       },
       "momentum_label": "outperforming"
     },
@@ -951,16 +951,16 @@
       "sector_id": "auto",
       "name": "Exide Industries",
       "rel_nifty50": {
-        "1M": 1.2929,
-        "3M": -18.0158,
-        "YTD": 12.2112,
-        "1Y": 12.2434
+        "1M": 2.2391,
+        "3M": -13.5527,
+        "YTD": 16.1138,
+        "1Y": 14.8991
       },
       "rel_nifty500": {
-        "1M": 1.196,
-        "3M": -13.4229,
-        "YTD": 9.5631,
-        "1Y": 9.2222
+        "1M": 2.32,
+        "3M": -8.8669,
+        "YTD": 13.6703,
+        "1Y": 12.3836
       },
       "momentum_label": "mixed"
     },
@@ -968,16 +968,16 @@
       "sector_id": "fmcg",
       "name": "Hindustan Unilever",
       "rel_nifty50": {
-        "1M": 7.2781,
-        "3M": 2.5087,
-        "YTD": -4.6604,
-        "1Y": -3.5429
+        "1M": 5.5181,
+        "3M": 0.2902,
+        "YTD": -5.2108,
+        "1Y": -3.5919
       },
       "rel_nifty500": {
-        "1M": 7.1812,
-        "3M": 7.1016,
-        "YTD": -7.3085,
-        "1Y": -6.5641
+        "1M": 5.599,
+        "3M": 4.976,
+        "YTD": -7.6543,
+        "1Y": -6.1074
       },
       "momentum_label": "outperforming"
     },
@@ -985,33 +985,33 @@
       "sector_id": "fmcg",
       "name": "ITC",
       "rel_nifty50": {
-        "1M": 0.8478,
-        "3M": 6.0756,
-        "YTD": -14.5755,
-        "1Y": -23.4892
+        "1M": -1.2218,
+        "3M": 1.0202,
+        "YTD": -15.1977,
+        "1Y": -23.782
       },
       "rel_nifty500": {
-        "1M": 0.7509,
-        "3M": 10.6685,
-        "YTD": -17.2236,
-        "1Y": -26.5104
+        "1M": -1.1409,
+        "3M": 5.706,
+        "YTD": -17.6412,
+        "1Y": -26.2975
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "NESTLEIND.NS": {
       "sector_id": "fmcg",
       "name": "Nestle India",
       "rel_nifty50": {
-        "1M": -1.3894,
-        "3M": -15.2086,
-        "YTD": 2.1392,
-        "1Y": 5.7963
+        "1M": -1.5952,
+        "3M": -14.7584,
+        "YTD": 2.2702,
+        "1Y": 5.0268
       },
       "rel_nifty500": {
-        "1M": -1.4863,
-        "3M": -10.6157,
-        "YTD": -0.5089,
-        "1Y": 2.7751
+        "1M": -1.5143,
+        "3M": -10.0726,
+        "YTD": -0.1733,
+        "1Y": 2.5113
       },
       "momentum_label": "underperforming"
     },
@@ -1019,33 +1019,33 @@
       "sector_id": "fmcg",
       "name": "Britannia Industries",
       "rel_nifty50": {
-        "1M": 1.8455,
-        "3M": -12.2509,
-        "YTD": -17.1965,
-        "1Y": -19.6105
+        "1M": -2.6063,
+        "3M": -13.7694,
+        "YTD": -18.6176,
+        "1Y": -18.8995
       },
       "rel_nifty500": {
-        "1M": 1.7486,
-        "3M": -7.658,
-        "YTD": -19.8446,
-        "1Y": -22.6317
+        "1M": -2.5254,
+        "3M": -9.0836,
+        "YTD": -21.0611,
+        "1Y": -21.415
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "TATACONSUM.NS": {
       "sector_id": "fmcg",
       "name": "Tata Consumer Products",
       "rel_nifty50": {
-        "1M": 1.1371,
-        "3M": 6.8848,
-        "YTD": 0.6895,
-        "1Y": -0.1154
+        "1M": 0.891,
+        "3M": 5.9694,
+        "YTD": 0.1773,
+        "1Y": -0.0281
       },
       "rel_nifty500": {
-        "1M": 1.0402,
-        "3M": 11.4777,
-        "YTD": -1.9586,
-        "1Y": -3.1366
+        "1M": 0.9719,
+        "3M": 10.6552,
+        "YTD": -2.2662,
+        "1Y": -2.5436
       },
       "momentum_label": "outperforming"
     },
@@ -1053,33 +1053,33 @@
       "sector_id": "fmcg",
       "name": "Dabur India",
       "rel_nifty50": {
-        "1M": 0.6308,
-        "3M": -7.6551,
-        "YTD": -19.5234,
-        "1Y": -19.8593
+        "1M": -4.4135,
+        "3M": -11.0142,
+        "YTD": -20.6197,
+        "1Y": -19.1786
       },
       "rel_nifty500": {
-        "1M": 0.5339,
-        "3M": -3.0622,
-        "YTD": -22.1715,
-        "1Y": -22.8805
+        "1M": -4.3326,
+        "3M": -6.3284,
+        "YTD": -23.0632,
+        "1Y": -21.6941
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "MARICO.NS": {
       "sector_id": "fmcg",
       "name": "Marico",
       "rel_nifty50": {
-        "1M": 5.2945,
-        "3M": 10.7071,
-        "YTD": 29.4178,
-        "1Y": 31.2549
+        "1M": 3.5902,
+        "3M": 5.6003,
+        "YTD": 28.2387,
+        "1Y": 32.5919
       },
       "rel_nifty500": {
-        "1M": 5.1976,
-        "3M": 15.3,
-        "YTD": 26.7697,
-        "1Y": 28.2337
+        "1M": 3.6711,
+        "3M": 10.2861,
+        "YTD": 25.7952,
+        "1Y": 30.0764
       },
       "momentum_label": "outperforming"
     },
@@ -1087,16 +1087,16 @@
       "sector_id": "fmcg",
       "name": "Godrej Consumer Products",
       "rel_nifty50": {
-        "1M": -2.7484,
-        "3M": -9.1126,
-        "YTD": -26.8555,
-        "1Y": -24.7051
+        "1M": -6.8845,
+        "3M": -12.8141,
+        "YTD": -28.5676,
+        "1Y": -25.6587
       },
       "rel_nifty500": {
-        "1M": -2.8453,
-        "3M": -4.5197,
-        "YTD": -29.5036,
-        "1Y": -27.7263
+        "1M": -6.8036,
+        "3M": -8.1283,
+        "YTD": -31.0111,
+        "1Y": -28.1742
       },
       "momentum_label": "underperforming"
     },
@@ -1104,16 +1104,16 @@
       "sector_id": "fmcg",
       "name": "Colgate-Palmolive India",
       "rel_nifty50": {
-        "1M": -3.2461,
-        "3M": -17.9359,
-        "YTD": -17.3047,
-        "1Y": -18.3178
+        "1M": -8.6872,
+        "3M": -23.4485,
+        "YTD": -20.3572,
+        "1Y": -20.3555
       },
       "rel_nifty500": {
-        "1M": -3.343,
-        "3M": -13.343,
-        "YTD": -19.9528,
-        "1Y": -21.339
+        "1M": -8.6063,
+        "3M": -18.7627,
+        "YTD": -22.8007,
+        "1Y": -22.871
       },
       "momentum_label": "underperforming"
     },
@@ -1121,16 +1121,16 @@
       "sector_id": "fmcg",
       "name": "United Spirits",
       "rel_nifty50": {
-        "1M": -2.4007,
-        "3M": -5.5354,
-        "YTD": 3.7921,
-        "1Y": 3.4854
+        "1M": -9.3479,
+        "3M": -15.7618,
+        "YTD": -1.5584,
+        "1Y": -2.7723
       },
       "rel_nifty500": {
-        "1M": -2.4976,
-        "3M": -0.9425,
-        "YTD": 1.144,
-        "1Y": 0.4642
+        "1M": -9.267,
+        "3M": -11.076,
+        "YTD": -4.0019,
+        "1Y": -5.2878
       },
       "momentum_label": "underperforming"
     },
@@ -1138,16 +1138,16 @@
       "sector_id": "fmcg",
       "name": "Emami",
       "rel_nifty50": {
-        "1M": -3.8748,
-        "3M": -2.5726,
-        "YTD": -21.2892,
-        "1Y": -24.3654
+        "1M": -4.4424,
+        "3M": -7.9368,
+        "YTD": -21.0515,
+        "1Y": -19.8604
       },
       "rel_nifty500": {
-        "1M": -3.9717,
-        "3M": 2.0203,
-        "YTD": -23.9373,
-        "1Y": -27.3866
+        "1M": -4.3615,
+        "3M": -3.251,
+        "YTD": -23.495,
+        "1Y": -22.3759
       },
       "momentum_label": "underperforming"
     },
@@ -1155,33 +1155,33 @@
       "sector_id": "fmcg",
       "name": "Varun Beverages",
       "rel_nifty50": {
-        "1M": 0.7127,
-        "3M": -6.8737,
-        "YTD": -9.7384,
-        "1Y": -7.6022
+        "1M": -1.8221,
+        "3M": -12.6402,
+        "YTD": -11.6441,
+        "1Y": -9.1501
       },
       "rel_nifty500": {
-        "1M": 0.6158,
-        "3M": -2.2808,
-        "YTD": -12.3865,
-        "1Y": -10.6234
+        "1M": -1.7412,
+        "3M": -7.9544,
+        "YTD": -14.0876,
+        "1Y": -11.6656
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "SUNPHARMA.NS": {
       "sector_id": "pharma",
       "name": "Sun Pharmaceutical Industries",
       "rel_nifty50": {
-        "1M": 14.0082,
-        "3M": 7.9481,
-        "YTD": 27.7273,
-        "1Y": 24.674
+        "1M": 14.8162,
+        "3M": 5.5543,
+        "YTD": 27.0998,
+        "1Y": 25.9502
       },
       "rel_nifty500": {
-        "1M": 13.9113,
-        "3M": 12.541,
-        "YTD": 25.0792,
-        "1Y": 21.6528
+        "1M": 14.8971,
+        "3M": 10.2401,
+        "YTD": 24.6563,
+        "1Y": 23.4347
       },
       "momentum_label": "outperforming"
     },
@@ -1189,16 +1189,16 @@
       "sector_id": "pharma",
       "name": "Dr. Reddy's Laboratories",
       "rel_nifty50": {
-        "1M": -1.4728,
-        "3M": 8.5284,
-        "YTD": 12.9039,
-        "1Y": 10.0147
+        "1M": -3.3932,
+        "3M": 1.1406,
+        "YTD": 9.3842,
+        "1Y": 8.3286
       },
       "rel_nifty500": {
-        "1M": -1.5697,
-        "3M": 13.1213,
-        "YTD": 10.2558,
-        "1Y": 6.9935
+        "1M": -3.3123,
+        "3M": 5.8264,
+        "YTD": 6.9407,
+        "1Y": 5.8131
       },
       "momentum_label": "mixed"
     },
@@ -1206,16 +1206,16 @@
       "sector_id": "pharma",
       "name": "Cipla",
       "rel_nifty50": {
-        "1M": 10.1893,
-        "3M": 3.78,
-        "YTD": 7.5018,
-        "1Y": 6.3814
+        "1M": 10.0382,
+        "3M": 0.2215,
+        "YTD": 5.6913,
+        "1Y": 5.9895
       },
       "rel_nifty500": {
-        "1M": 10.0924,
-        "3M": 8.3729,
-        "YTD": 4.8537,
-        "1Y": 3.3602
+        "1M": 10.1191,
+        "3M": 4.9073,
+        "YTD": 3.2478,
+        "1Y": 3.474
       },
       "momentum_label": "outperforming"
     },
@@ -1223,16 +1223,16 @@
       "sector_id": "pharma",
       "name": "Divi's Laboratories",
       "rel_nifty50": {
-        "1M": 12.222,
-        "3M": 26.3834,
-        "YTD": 102.3238,
-        "1Y": 102.6888
+        "1M": 15.6798,
+        "3M": 25.0349,
+        "YTD": 107.1116,
+        "1Y": 102.3111
       },
       "rel_nifty500": {
-        "1M": 12.1251,
-        "3M": 30.9763,
-        "YTD": 99.6757,
-        "1Y": 99.6676
+        "1M": 15.7607,
+        "3M": 29.7207,
+        "YTD": 104.6681,
+        "1Y": 99.7956
       },
       "momentum_label": "outperforming"
     },
@@ -1240,16 +1240,16 @@
       "sector_id": "pharma",
       "name": "Apollo Hospitals Enterprise",
       "rel_nifty50": {
-        "1M": 7.921,
-        "3M": -1.0001,
-        "YTD": 36.2468,
-        "1Y": 38.6813
+        "1M": 2.4391,
+        "3M": -3.2126,
+        "YTD": 36.3015,
+        "1Y": 35.1632
       },
       "rel_nifty500": {
-        "1M": 7.8241,
-        "3M": 3.5928,
-        "YTD": 33.5987,
-        "1Y": 35.6601
+        "1M": 2.52,
+        "3M": 1.4732,
+        "YTD": 33.858,
+        "1Y": 32.6477
       },
       "momentum_label": "mixed"
     },
@@ -1257,16 +1257,16 @@
       "sector_id": "pharma",
       "name": "Max Healthcare Institute",
       "rel_nifty50": {
-        "1M": 7.3376,
-        "3M": -1.5246,
-        "YTD": 8.9934,
-        "1Y": 9.6377
+        "1M": 0.7918,
+        "3M": -4.9105,
+        "YTD": 7.6771,
+        "1Y": 4.5723
       },
       "rel_nifty500": {
-        "1M": 7.2407,
-        "3M": 3.0683,
-        "YTD": 6.3453,
-        "1Y": 6.6165
+        "1M": 0.8727,
+        "3M": -0.2247,
+        "YTD": 5.2336,
+        "1Y": 2.0568
       },
       "momentum_label": "mixed"
     },
@@ -1274,16 +1274,16 @@
       "sector_id": "pharma",
       "name": "Torrent Pharmaceuticals",
       "rel_nifty50": {
-        "1M": 8.89,
-        "3M": -4.0189,
-        "YTD": 36.1091,
-        "1Y": 37.6156
+        "1M": 7.6477,
+        "3M": -5.83,
+        "YTD": 36.2251,
+        "1Y": 36.6973
       },
       "rel_nifty500": {
-        "1M": 8.7931,
-        "3M": 0.574,
-        "YTD": 33.461,
-        "1Y": 34.5944
+        "1M": 7.7286,
+        "3M": -1.1442,
+        "YTD": 33.7816,
+        "1Y": 34.1818
       },
       "momentum_label": "mixed"
     },
@@ -1291,16 +1291,16 @@
       "sector_id": "pharma",
       "name": "Lupin",
       "rel_nifty50": {
-        "1M": 13.8938,
-        "3M": -0.5059,
-        "YTD": 10.2633,
-        "1Y": 8.1658
+        "1M": 7.7241,
+        "3M": -8.5621,
+        "YTD": 4.2638,
+        "1Y": 4.0461
       },
       "rel_nifty500": {
-        "1M": 13.7969,
-        "3M": 4.087,
-        "YTD": 7.6152,
-        "1Y": 5.1446
+        "1M": 7.805,
+        "3M": -3.8763,
+        "YTD": 1.8203,
+        "1Y": 1.5306
       },
       "momentum_label": "mixed"
     },
@@ -1308,16 +1308,16 @@
       "sector_id": "pharma",
       "name": "Aurobindo Pharma",
       "rel_nifty50": {
-        "1M": 4.8158,
-        "3M": 3.1752,
-        "YTD": 62.2106,
-        "1Y": 60.9489
+        "1M": 7.6208,
+        "3M": 2.7693,
+        "YTD": 64.964,
+        "1Y": 62.4922
       },
       "rel_nifty500": {
-        "1M": 4.7189,
-        "3M": 7.7681,
-        "YTD": 59.5625,
-        "1Y": 57.9277
+        "1M": 7.7017,
+        "3M": 7.4551,
+        "YTD": 62.5205,
+        "1Y": 59.9767
       },
       "momentum_label": "outperforming"
     },
@@ -1325,33 +1325,33 @@
       "sector_id": "pharma",
       "name": "Biocon",
       "rel_nifty50": {
-        "1M": 18.198,
-        "3M": 2.7835,
-        "YTD": 13.7844,
-        "1Y": 11.2357
+        "1M": 17.7108,
+        "3M": -1.3712,
+        "YTD": 11.3462,
+        "1Y": 8.455
       },
       "rel_nifty500": {
-        "1M": 18.1011,
-        "3M": 7.3764,
-        "YTD": 11.1363,
-        "1Y": 8.2145
+        "1M": 17.7917,
+        "3M": 3.3146,
+        "YTD": 8.9027,
+        "1Y": 5.9395
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "ZYDUSLIFE.NS": {
       "sector_id": "pharma",
       "name": "Zydus Lifesciences",
       "rel_nifty50": {
-        "1M": 9.4383,
-        "3M": 5.2534,
-        "YTD": 47.9623,
-        "1Y": 46.9249
+        "1M": 9.502,
+        "3M": 1.3916,
+        "YTD": 46.4961,
+        "1Y": 46.0506
       },
       "rel_nifty500": {
-        "1M": 9.3414,
-        "3M": 9.8463,
-        "YTD": 45.3142,
-        "1Y": 43.9037
+        "1M": 9.5829,
+        "3M": 6.0774,
+        "YTD": 44.0526,
+        "1Y": 43.5351
       },
       "momentum_label": "outperforming"
     },
@@ -1359,16 +1359,16 @@
       "sector_id": "pharma",
       "name": "Alkem Laboratories",
       "rel_nifty50": {
-        "1M": 1.2708,
-        "3M": -11.5572,
-        "YTD": 0.2992,
-        "1Y": -1.9905
+        "1M": 4.3881,
+        "3M": -10.5623,
+        "YTD": -0.1283,
+        "1Y": -1.923
       },
       "rel_nifty500": {
-        "1M": 1.1739,
-        "3M": -6.9643,
-        "YTD": -2.3489,
-        "1Y": -5.0117
+        "1M": 4.469,
+        "3M": -5.8765,
+        "YTD": -2.5718,
+        "1Y": -4.4385
       },
       "momentum_label": "mixed"
     },
@@ -1376,16 +1376,16 @@
       "sector_id": "metals",
       "name": "Tata Steel",
       "rel_nifty50": {
-        "1M": -10.9005,
-        "3M": -22.3303,
-        "YTD": -8.7647,
-        "1Y": -2.6847
+        "1M": -2.5427,
+        "3M": -25.3624,
+        "YTD": -9.5962,
+        "1Y": -3.5598
       },
       "rel_nifty500": {
-        "1M": -10.9974,
-        "3M": -17.7374,
-        "YTD": -11.4128,
-        "1Y": -5.7059
+        "1M": -2.4618,
+        "3M": -20.6766,
+        "YTD": -12.0397,
+        "1Y": -6.0753
       },
       "momentum_label": "underperforming"
     },
@@ -1393,33 +1393,33 @@
       "sector_id": "metals",
       "name": "JSW Steel",
       "rel_nifty50": {
-        "1M": -3.4558,
-        "3M": -5.4963,
-        "YTD": 13.626,
-        "1Y": 21.9343
+        "1M": 0.0826,
+        "3M": -6.7709,
+        "YTD": 15.0839,
+        "1Y": 23.2815
       },
       "rel_nifty500": {
-        "1M": -3.5527,
-        "3M": -0.9034,
-        "YTD": 10.9779,
-        "1Y": 18.9131
+        "1M": 0.1635,
+        "3M": -2.0851,
+        "YTD": 12.6404,
+        "1Y": 20.766
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "HINDALCO.NS": {
       "sector_id": "metals",
       "name": "Hindalco Industries",
       "rel_nifty50": {
-        "1M": 0.8601,
-        "3M": -16.3768,
-        "YTD": 5.0235,
-        "1Y": 8.3795
+        "1M": 2.3944,
+        "3M": -15.9736,
+        "YTD": 6.0615,
+        "1Y": 9.6702
       },
       "rel_nifty500": {
-        "1M": 0.7632,
-        "3M": -11.7839,
-        "YTD": 2.3754,
-        "1Y": 5.3583
+        "1M": 2.4753,
+        "3M": -11.2878,
+        "YTD": 3.618,
+        "1Y": 7.1547
       },
       "momentum_label": "mixed"
     },
@@ -1427,16 +1427,16 @@
       "sector_id": "metals",
       "name": "Vedanta",
       "rel_nifty50": {
-        "1M": -7.9582,
-        "3M": -23.9778,
-        "YTD": -60.1137,
-        "1Y": -59.8219
+        "1M": -5.4713,
+        "3M": -26.6234,
+        "YTD": -59.85,
+        "1Y": -59.5894
       },
       "rel_nifty500": {
-        "1M": -8.0551,
-        "3M": -19.3849,
-        "YTD": -62.7618,
-        "1Y": -62.8431
+        "1M": -5.3904,
+        "3M": -21.9376,
+        "YTD": -62.2935,
+        "1Y": -62.1049
       },
       "momentum_label": "underperforming"
     },
@@ -1444,16 +1444,16 @@
       "sector_id": "metals",
       "name": "NMDC",
       "rel_nifty50": {
-        "1M": -3.8747,
-        "3M": -25.6173,
-        "YTD": -18.375,
-        "1Y": -12.1581
+        "1M": -3.1393,
+        "3M": -29.0647,
+        "YTD": -18.8723,
+        "1Y": -16.7578
       },
       "rel_nifty500": {
-        "1M": -3.9716,
-        "3M": -21.0244,
-        "YTD": -21.0231,
-        "1Y": -15.1793
+        "1M": -3.0584,
+        "3M": -24.3789,
+        "YTD": -21.3158,
+        "1Y": -19.2733
       },
       "momentum_label": "underperforming"
     },
@@ -1461,33 +1461,33 @@
       "sector_id": "metals",
       "name": "Coal India",
       "rel_nifty50": {
-        "1M": -1.9456,
-        "3M": -15.5097,
-        "YTD": -1.4728,
-        "1Y": 1.0767
+        "1M": 0.535,
+        "3M": -18.8558,
+        "YTD": -1.0449,
+        "1Y": -1.513
       },
       "rel_nifty500": {
-        "1M": -2.0425,
-        "3M": -10.9168,
-        "YTD": -4.1209,
-        "1Y": -1.9445
+        "1M": 0.6159,
+        "3M": -14.17,
+        "YTD": -3.4884,
+        "1Y": -4.0285
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "NATIONALUM.NS": {
       "sector_id": "metals",
       "name": "National Aluminium Company",
       "rel_nifty50": {
-        "1M": -3.2988,
-        "3M": -23.456,
-        "YTD": -1.7548,
-        "1Y": 9.2179
+        "1M": -2.0539,
+        "3M": -28.2246,
+        "YTD": -3.9664,
+        "1Y": 2.0771
       },
       "rel_nifty500": {
-        "1M": -3.3957,
-        "3M": -18.8631,
-        "YTD": -4.4029,
-        "1Y": 6.1967
+        "1M": -1.973,
+        "3M": -23.5388,
+        "YTD": -6.4099,
+        "1Y": -0.4384
       },
       "momentum_label": "underperforming"
     },
@@ -1495,16 +1495,16 @@
       "sector_id": "metals",
       "name": "Steel Authority of India",
       "rel_nifty50": {
-        "1M": -6.1489,
-        "3M": -21.5721,
-        "YTD": 7.4727,
-        "1Y": 23.8304
+        "1M": -5.128,
+        "3M": -26.3261,
+        "YTD": 6.5461,
+        "1Y": 19.5268
       },
       "rel_nifty500": {
-        "1M": -6.2458,
-        "3M": -16.9792,
-        "YTD": 4.8246,
-        "1Y": 20.8092
+        "1M": -5.0471,
+        "3M": -21.6403,
+        "YTD": 4.1026,
+        "1Y": 17.0113
       },
       "momentum_label": "underperforming"
     },
@@ -1512,16 +1512,16 @@
       "sector_id": "metals",
       "name": "Jindal Steel & Power",
       "rel_nifty50": {
-        "1M": -4.9294,
-        "3M": -12.3659,
-        "YTD": 4.9308,
-        "1Y": 10.5716
+        "1M": -3.6692,
+        "3M": -15.7551,
+        "YTD": 5.0255,
+        "1Y": 12.075
       },
       "rel_nifty500": {
-        "1M": -5.0263,
-        "3M": -7.773,
-        "YTD": 2.2827,
-        "1Y": 7.5504
+        "1M": -3.5883,
+        "3M": -11.0693,
+        "YTD": 2.582,
+        "1Y": 9.5595
       },
       "momentum_label": "underperforming"
     },
@@ -1529,16 +1529,16 @@
       "sector_id": "metals",
       "name": "Hindustan Zinc",
       "rel_nifty50": {
-        "1M": 1.7728,
-        "3M": -18.4585,
-        "YTD": -9.0476,
-        "1Y": -7.3215
+        "1M": 1.3035,
+        "3M": -18.5982,
+        "YTD": -9.3599,
+        "1Y": -11.1793
       },
       "rel_nifty500": {
-        "1M": 1.6759,
-        "3M": -13.8656,
-        "YTD": -11.6957,
-        "1Y": -10.3427
+        "1M": 1.3844,
+        "3M": -13.9124,
+        "YTD": -11.8034,
+        "1Y": -13.6948
       },
       "momentum_label": "mixed"
     },
@@ -1546,16 +1546,16 @@
       "sector_id": "metals",
       "name": "MOIL",
       "rel_nifty50": {
-        "1M": 6.4161,
-        "3M": -14.8526,
-        "YTD": -35.3974,
-        "1Y": -27.5086
+        "1M": 11.2511,
+        "3M": -12.6747,
+        "YTD": -32.0224,
+        "1Y": -28.311
       },
       "rel_nifty500": {
-        "1M": 6.3192,
-        "3M": -10.2597,
-        "YTD": -38.0455,
-        "1Y": -30.5298
+        "1M": 11.332,
+        "3M": -7.9889,
+        "YTD": -34.4659,
+        "1Y": -30.8265
       },
       "momentum_label": "mixed"
     },
@@ -1563,16 +1563,16 @@
       "sector_id": "metals",
       "name": "APL Apollo Tubes",
       "rel_nifty50": {
-        "1M": -25.6054,
-        "3M": -37.4886,
-        "YTD": -14.6094,
-        "1Y": -7.7378
+        "1M": -3.9184,
+        "3M": -36.3809,
+        "YTD": -15.469,
+        "1Y": -10.6175
       },
       "rel_nifty500": {
-        "1M": -25.7023,
-        "3M": -32.8957,
-        "YTD": -17.2575,
-        "1Y": -10.759
+        "1M": -3.8375,
+        "3M": -31.6951,
+        "YTD": -17.9125,
+        "1Y": -13.133
       },
       "momentum_label": "underperforming"
     },
@@ -1580,16 +1580,16 @@
       "sector_id": "energy",
       "name": "Reliance Industries",
       "rel_nifty50": {
-        "1M": -10.5683,
-        "3M": -8.6053,
-        "YTD": -19.3203,
-        "1Y": -18.9844
+        "1M": -8.7719,
+        "3M": -8.8267,
+        "YTD": -18.698,
+        "1Y": -17.8436
       },
       "rel_nifty500": {
-        "1M": -10.6652,
-        "3M": -4.0124,
-        "YTD": -21.9684,
-        "1Y": -22.0056
+        "1M": -8.691,
+        "3M": -4.1409,
+        "YTD": -21.1415,
+        "1Y": -20.3591
       },
       "momentum_label": "underperforming"
     },
@@ -1597,16 +1597,16 @@
       "sector_id": "energy",
       "name": "Oil and Natural Gas Corporation",
       "rel_nifty50": {
-        "1M": -5.5399,
-        "3M": -16.9904,
-        "YTD": -7.2018,
-        "1Y": -6.1285
+        "1M": -2.5583,
+        "3M": -19.0116,
+        "YTD": -5.6812,
+        "1Y": -4.0743
       },
       "rel_nifty500": {
-        "1M": -5.6368,
-        "3M": -12.3975,
-        "YTD": -9.8499,
-        "1Y": -9.1497
+        "1M": -2.4774,
+        "3M": -14.3258,
+        "YTD": -8.1247,
+        "1Y": -6.5898
       },
       "momentum_label": "underperforming"
     },
@@ -1614,16 +1614,16 @@
       "sector_id": "energy",
       "name": "Bharat Petroleum Corporation",
       "rel_nifty50": {
-        "1M": -4.7012,
-        "3M": -15.5538,
-        "YTD": -20.4983,
-        "1Y": -17.8686
+        "1M": -4.1643,
+        "3M": -14.5962,
+        "YTD": -20.1998,
+        "1Y": -16.9552
       },
       "rel_nifty500": {
-        "1M": -4.7981,
-        "3M": -10.9609,
-        "YTD": -23.1464,
-        "1Y": -20.8898
+        "1M": -4.0834,
+        "3M": -9.9104,
+        "YTD": -22.6433,
+        "1Y": -19.4707
       },
       "momentum_label": "underperforming"
     },
@@ -1631,33 +1631,33 @@
       "sector_id": "energy",
       "name": "Indian Oil Corporation",
       "rel_nifty50": {
-        "1M": -1.1638,
-        "3M": -4.3641,
-        "YTD": -10.9887,
-        "1Y": -10.0185
+        "1M": 1.4387,
+        "3M": -1.9675,
+        "YTD": -8.2559,
+        "1Y": -5.6881
       },
       "rel_nifty500": {
-        "1M": -1.2607,
-        "3M": 0.2288,
-        "YTD": -13.6368,
-        "1Y": -13.0397
+        "1M": 1.5196,
+        "3M": 2.7183,
+        "YTD": -10.6994,
+        "1Y": -8.2036
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "GAIL.NS": {
       "sector_id": "energy",
       "name": "GAIL India",
       "rel_nifty50": {
-        "1M": -2.2317,
-        "3M": -1.2156,
-        "YTD": 11.9381,
-        "1Y": 13.4555
+        "1M": -2.4154,
+        "3M": -5.7257,
+        "YTD": 8.4591,
+        "1Y": 8.9161
       },
       "rel_nifty500": {
-        "1M": -2.3286,
-        "3M": 3.3773,
-        "YTD": 9.29,
-        "1Y": 10.4343
+        "1M": -2.3345,
+        "3M": -1.0399,
+        "YTD": 6.0156,
+        "1Y": 6.4006
       },
       "momentum_label": "underperforming"
     },
@@ -1665,16 +1665,16 @@
       "sector_id": "energy",
       "name": "Power Grid Corporation of India",
       "rel_nifty50": {
-        "1M": 0.8331,
-        "3M": -11.6463,
-        "YTD": 1.4488,
-        "1Y": 3.6128
+        "1M": 1.387,
+        "3M": -9.0886,
+        "YTD": 3.6875,
+        "1Y": 3.2029
       },
       "rel_nifty500": {
-        "1M": 0.7362,
-        "3M": -7.0534,
-        "YTD": -1.1993,
-        "1Y": 0.5916
+        "1M": 1.4679,
+        "3M": -4.4028,
+        "YTD": 1.244,
+        "1Y": 0.6874
       },
       "momentum_label": "mixed"
     },
@@ -1682,33 +1682,33 @@
       "sector_id": "energy",
       "name": "NTPC",
       "rel_nifty50": {
-        "1M": -1.3133,
-        "3M": -10.5434,
-        "YTD": -2.4899,
-        "1Y": 1.6086
+        "1M": 0.511,
+        "3M": -12.7984,
+        "YTD": -2.6641,
+        "1Y": 1.3275
       },
       "rel_nifty500": {
-        "1M": -1.4102,
-        "3M": -5.9505,
-        "YTD": -5.138,
-        "1Y": -1.4126
+        "1M": 0.5919,
+        "3M": -8.1126,
+        "YTD": -5.1076,
+        "1Y": -1.188
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "ADANIGREEN.NS": {
       "sector_id": "energy",
       "name": "Adani Green Energy",
       "rel_nifty50": {
-        "1M": -22.0114,
-        "3M": -26.0596,
-        "YTD": 11.0538,
-        "1Y": 11.4053
+        "1M": -22.6456,
+        "3M": -25.855,
+        "YTD": 7.8258,
+        "1Y": 8.9317
       },
       "rel_nifty500": {
-        "1M": -22.1083,
-        "3M": -21.4667,
-        "YTD": 8.4057,
-        "1Y": 8.3841
+        "1M": -22.5647,
+        "3M": -21.1692,
+        "YTD": 5.3823,
+        "1Y": 6.4162
       },
       "momentum_label": "underperforming"
     },
@@ -1716,16 +1716,16 @@
       "sector_id": "energy",
       "name": "Tata Power Company",
       "rel_nifty50": {
-        "1M": -6.437,
-        "3M": -24.0375,
-        "YTD": -13.8262,
-        "1Y": -13.5315
+        "1M": -3.1109,
+        "3M": -22.4219,
+        "YTD": -13.6966,
+        "1Y": -13.2432
       },
       "rel_nifty500": {
-        "1M": -6.5339,
-        "3M": -19.4446,
-        "YTD": -16.4743,
-        "1Y": -16.5527
+        "1M": -3.03,
+        "3M": -17.7361,
+        "YTD": -16.1401,
+        "1Y": -15.7587
       },
       "momentum_label": "underperforming"
     },
@@ -1733,16 +1733,16 @@
       "sector_id": "energy",
       "name": "Adani Power",
       "rel_nifty50": {
-        "1M": -9.3784,
-        "3M": -18.1803,
-        "YTD": 29.4019,
-        "1Y": 34.8876
+        "1M": -7.8557,
+        "3M": -13.8652,
+        "YTD": 31.7074,
+        "1Y": 36.7134
       },
       "rel_nifty500": {
-        "1M": -9.4753,
-        "3M": -13.5874,
-        "YTD": 26.7538,
-        "1Y": 31.8664
+        "1M": -7.7748,
+        "3M": -9.1794,
+        "YTD": 29.2639,
+        "1Y": 34.1979
       },
       "momentum_label": "underperforming"
     },
@@ -1750,16 +1750,16 @@
       "sector_id": "energy",
       "name": "Petronet LNG",
       "rel_nifty50": {
-        "1M": 2.4857,
-        "3M": 6.0132,
-        "YTD": 19.6306,
-        "1Y": 26.8437
+        "1M": 4.521,
+        "3M": 8.9832,
+        "YTD": 21.2926,
+        "1Y": 24.2355
       },
       "rel_nifty500": {
-        "1M": 2.3888,
-        "3M": 10.6061,
-        "YTD": 16.9825,
-        "1Y": 23.8225
+        "1M": 4.6019,
+        "3M": 13.669,
+        "YTD": 18.8491,
+        "1Y": 21.72
       },
       "momentum_label": "outperforming"
     },
@@ -1767,16 +1767,16 @@
       "sector_id": "energy",
       "name": "Indraprastha Gas",
       "rel_nifty50": {
-        "1M": -4.3311,
-        "3M": -12.169,
-        "YTD": -22.5313,
-        "1Y": -25.3682
+        "1M": -4.5536,
+        "3M": -9.4975,
+        "YTD": -20.6767,
+        "1Y": -21.3876
       },
       "rel_nifty500": {
-        "1M": -4.428,
-        "3M": -7.5761,
-        "YTD": -25.1794,
-        "1Y": -28.3894
+        "1M": -4.4727,
+        "3M": -4.8117,
+        "YTD": -23.1202,
+        "1Y": -23.9031
       },
       "momentum_label": "underperforming"
     },
@@ -1784,16 +1784,16 @@
       "sector_id": "financials_nbfc",
       "name": "Bajaj Finance",
       "rel_nifty50": {
-        "1M": -2.5191,
-        "3M": -5.6183,
-        "YTD": 13.4063,
-        "1Y": 9.1044
+        "1M": -1.5981,
+        "3M": -0.1436,
+        "YTD": 13.7844,
+        "1Y": 9.553
       },
       "rel_nifty500": {
-        "1M": -2.616,
-        "3M": -1.0254,
-        "YTD": 10.7582,
-        "1Y": 6.0832
+        "1M": -1.5172,
+        "3M": 4.5422,
+        "YTD": 11.3409,
+        "1Y": 7.0375
       },
       "momentum_label": "underperforming"
     },
@@ -1801,16 +1801,16 @@
       "sector_id": "financials_nbfc",
       "name": "Bajaj Finserv",
       "rel_nifty50": {
-        "1M": -2.8289,
-        "3M": -10.4294,
-        "YTD": -7.336,
-        "1Y": -7.8858
+        "1M": -2.7266,
+        "3M": -6.13,
+        "YTD": -7.1586,
+        "1Y": -7.1179
       },
       "rel_nifty500": {
-        "1M": -2.9258,
-        "3M": -5.8365,
-        "YTD": -9.9841,
-        "1Y": -10.907
+        "1M": -2.6457,
+        "3M": -1.4442,
+        "YTD": -9.6021,
+        "1Y": -9.6334
       },
       "momentum_label": "underperforming"
     },
@@ -1818,33 +1818,33 @@
       "sector_id": "financials_nbfc",
       "name": "HDFC Life Insurance Company",
       "rel_nifty50": {
-        "1M": 1.6995,
-        "3M": -1.8997,
-        "YTD": -18.8519,
-        "1Y": -20.8387
+        "1M": 1.6994,
+        "3M": 1.0615,
+        "YTD": -18.9443,
+        "1Y": -19.5012
       },
       "rel_nifty500": {
-        "1M": 1.6026,
-        "3M": 2.6932,
-        "YTD": -21.5,
-        "1Y": -23.8599
+        "1M": 1.7803,
+        "3M": 5.7473,
+        "YTD": -21.3878,
+        "1Y": -22.0167
       },
-      "momentum_label": "mixed"
+      "momentum_label": "outperforming"
     },
     "SBILIFE.NS": {
       "sector_id": "financials_nbfc",
       "name": "SBI Life Insurance Company",
       "rel_nifty50": {
-        "1M": -2.122,
-        "3M": -7.6227,
-        "YTD": -9.5707,
-        "1Y": -9.4978
+        "1M": -3.3503,
+        "3M": -10.4973,
+        "YTD": -11.4344,
+        "1Y": -10.8195
       },
       "rel_nifty500": {
-        "1M": -2.2189,
-        "3M": -3.0298,
-        "YTD": -12.2188,
-        "1Y": -12.519
+        "1M": -3.2694,
+        "3M": -5.8115,
+        "YTD": -13.8779,
+        "1Y": -13.335
       },
       "momentum_label": "underperforming"
     },
@@ -1852,16 +1852,16 @@
       "sector_id": "financials_nbfc",
       "name": "Power Finance Corporation",
       "rel_nifty50": {
-        "1M": -4.5341,
-        "3M": -18.1585,
-        "YTD": -11.5777,
-        "1Y": -5.5576
+        "1M": -5.7253,
+        "3M": -19.7953,
+        "YTD": -12.755,
+        "1Y": -10.1866
       },
       "rel_nifty500": {
-        "1M": -4.631,
-        "3M": -13.5656,
-        "YTD": -14.2258,
-        "1Y": -8.5788
+        "1M": -5.6444,
+        "3M": -15.1095,
+        "YTD": -15.1985,
+        "1Y": -12.7021
       },
       "momentum_label": "underperforming"
     },
@@ -1869,16 +1869,16 @@
       "sector_id": "financials_nbfc",
       "name": "REC",
       "rel_nifty50": {
-        "1M": -7.7226,
-        "3M": -19.7365,
-        "YTD": -22.0075,
-        "1Y": -15.5486
+        "1M": -4.1986,
+        "3M": -18.8274,
+        "YTD": -20.5791,
+        "1Y": -17.8173
       },
       "rel_nifty500": {
-        "1M": -7.8195,
-        "3M": -15.1436,
-        "YTD": -24.6556,
-        "1Y": -18.5698
+        "1M": -4.1177,
+        "3M": -14.1416,
+        "YTD": -23.0226,
+        "1Y": -20.3328
       },
       "momentum_label": "underperforming"
     },
@@ -1886,16 +1886,16 @@
       "sector_id": "financials_nbfc",
       "name": "Cholamandalam Investment and Finance",
       "rel_nifty50": {
-        "1M": -9.5611,
-        "3M": -11.4843,
-        "YTD": 2.637,
-        "1Y": 4.4242
+        "1M": -4.5275,
+        "3M": -5.963,
+        "YTD": 4.4206,
+        "1Y": 5.9644
       },
       "rel_nifty500": {
-        "1M": -9.658,
-        "3M": -6.8914,
-        "YTD": -0.0111,
-        "1Y": 1.403
+        "1M": -4.4466,
+        "3M": -1.2772,
+        "YTD": 1.9771,
+        "1Y": 3.4489
       },
       "momentum_label": "underperforming"
     },
@@ -1903,16 +1903,16 @@
       "sector_id": "financials_nbfc",
       "name": "Muthoot Finance",
       "rel_nifty50": {
-        "1M": -12.3372,
-        "3M": -21.2424,
-        "YTD": -34.2075,
-        "1Y": -34.2336
+        "1M": -2.5302,
+        "3M": -22.119,
+        "YTD": -32.2955,
+        "1Y": -31.7315
       },
       "rel_nifty500": {
-        "1M": -12.4341,
-        "3M": -16.6495,
-        "YTD": -36.8556,
-        "1Y": -37.2548
+        "1M": -2.4493,
+        "3M": -17.4332,
+        "YTD": -34.739,
+        "1Y": -34.247
       },
       "momentum_label": "underperforming"
     },
@@ -1920,16 +1920,16 @@
       "sector_id": "financials_nbfc",
       "name": "Shriram Finance",
       "rel_nifty50": {
-        "1M": -10.3348,
-        "3M": -22.1837,
-        "YTD": -11.2188,
-        "1Y": 2.5855
+        "1M": -12.1377,
+        "3M": -21.503,
+        "YTD": -11.1425,
+        "1Y": -7.1177
       },
       "rel_nifty500": {
-        "1M": -10.4317,
-        "3M": -17.5908,
-        "YTD": -13.8669,
-        "1Y": -0.4357
+        "1M": -12.0568,
+        "3M": -16.8172,
+        "YTD": -13.586,
+        "1Y": -9.6332
       },
       "momentum_label": "underperforming"
     },
@@ -1937,33 +1937,33 @@
       "sector_id": "financials_nbfc",
       "name": "Life Insurance Corporation of India",
       "rel_nifty50": {
-        "1M": 2.0891,
-        "3M": -6.7285,
-        "YTD": -1.3328,
-        "1Y": -1.6463
+        "1M": -1.1508,
+        "3M": -10.7225,
+        "YTD": -2.5269,
+        "1Y": -2.6647
       },
       "rel_nifty500": {
-        "1M": 1.9922,
-        "3M": -2.1356,
-        "YTD": -3.9809,
-        "1Y": -4.6675
+        "1M": -1.0699,
+        "3M": -6.0367,
+        "YTD": -4.9704,
+        "1Y": -5.1802
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "MANAPPURAM.NS": {
       "sector_id": "financials_nbfc",
       "name": "Manappuram Finance",
       "rel_nifty50": {
-        "1M": -11.8783,
-        "3M": -30.3038,
-        "YTD": -17.217,
-        "1Y": -10.8283
+        "1M": -3.7858,
+        "3M": -29.6018,
+        "YTD": -13.9111,
+        "1Y": -14.046
       },
       "rel_nifty500": {
-        "1M": -11.9752,
-        "3M": -25.7109,
-        "YTD": -19.8651,
-        "1Y": -13.8495
+        "1M": -3.7049,
+        "3M": -24.916,
+        "YTD": -16.3546,
+        "1Y": -16.5615
       },
       "momentum_label": "underperforming"
     },
@@ -1971,16 +1971,16 @@
       "sector_id": "financials_nbfc",
       "name": "Aditya Birla Capital",
       "rel_nifty50": {
-        "1M": -2.7239,
-        "3M": -10.3742,
-        "YTD": 14.6944,
-        "1Y": 19.2477
+        "1M": -3.0818,
+        "3M": -6.6021,
+        "YTD": 14.3363,
+        "1Y": 18.9698
       },
       "rel_nifty500": {
-        "1M": -2.8208,
-        "3M": -5.7813,
-        "YTD": 12.0463,
-        "1Y": 16.2265
+        "1M": -3.0009,
+        "3M": -1.9163,
+        "YTD": 11.8928,
+        "1Y": 16.4543
       },
       "momentum_label": "underperforming"
     },
@@ -1988,33 +1988,33 @@
       "sector_id": "capital_goods_infra",
       "name": "Larsen & Toubro",
       "rel_nifty50": {
-        "1M": 2.0022,
-        "3M": 1.117,
-        "YTD": 6.0524,
-        "1Y": 7.6228
+        "1M": 3.2025,
+        "3M": -0.2423,
+        "YTD": 5.2352,
+        "1Y": 7.4012
       },
       "rel_nifty500": {
-        "1M": 1.9053,
-        "3M": 5.7099,
-        "YTD": 3.4043,
-        "1Y": 4.6016
+        "1M": 3.2834,
+        "3M": 4.4435,
+        "YTD": 2.7917,
+        "1Y": 4.8857
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "SIEMENS.NS": {
       "sector_id": "capital_goods_infra",
       "name": "Siemens India",
       "rel_nifty50": {
-        "1M": 4.7572,
-        "3M": -14.2046,
-        "YTD": 23.143,
-        "1Y": 22.5654
+        "1M": 4.3787,
+        "3M": -12.6543,
+        "YTD": 23.8122,
+        "1Y": 23.5351
       },
       "rel_nifty500": {
-        "1M": 4.6603,
-        "3M": -9.6117,
-        "YTD": 20.4949,
-        "1Y": 19.5442
+        "1M": 4.4596,
+        "3M": -7.9685,
+        "YTD": 21.3687,
+        "1Y": 21.0196
       },
       "momentum_label": "mixed"
     },
@@ -2022,16 +2022,16 @@
       "sector_id": "capital_goods_infra",
       "name": "ABB India",
       "rel_nifty50": {
-        "1M": 7.5982,
-        "3M": -6.9438,
-        "YTD": 46.6291,
-        "1Y": 47.6151
+        "1M": 10.4865,
+        "3M": -3.4281,
+        "YTD": 49.5505,
+        "1Y": 48.4544
       },
       "rel_nifty500": {
-        "1M": 7.5013,
-        "3M": -2.3509,
-        "YTD": 43.981,
-        "1Y": 44.5939
+        "1M": 10.5674,
+        "3M": 1.2577,
+        "YTD": 47.107,
+        "1Y": 45.9389
       },
       "momentum_label": "mixed"
     },
@@ -2039,16 +2039,16 @@
       "sector_id": "capital_goods_infra",
       "name": "Bharat Electronics",
       "rel_nifty50": {
-        "1M": 3.9278,
-        "3M": -3.6182,
-        "YTD": 7.0048,
-        "1Y": 9.6602
+        "1M": 4.4672,
+        "3M": -4.41,
+        "YTD": 7.0089,
+        "1Y": 6.3962
       },
       "rel_nifty500": {
-        "1M": 3.8309,
-        "3M": 0.9747,
-        "YTD": 4.3567,
-        "1Y": 6.639
+        "1M": 4.5481,
+        "3M": 0.2758,
+        "YTD": 4.5654,
+        "1Y": 3.8807
       },
       "momentum_label": "mixed"
     },
@@ -2056,16 +2056,16 @@
       "sector_id": "capital_goods_infra",
       "name": "Hindustan Aeronautics",
       "rel_nifty50": {
-        "1M": 16.9783,
-        "3M": 5.6538,
-        "YTD": 28.0568,
-        "1Y": 30.904
+        "1M": 19.0598,
+        "3M": 9.3168,
+        "YTD": 32.4198,
+        "1Y": 31.72
       },
       "rel_nifty500": {
-        "1M": 16.8814,
-        "3M": 10.2467,
-        "YTD": 25.4087,
-        "1Y": 27.8828
+        "1M": 19.1407,
+        "3M": 14.0026,
+        "YTD": 29.9763,
+        "1Y": 29.2045
       },
       "momentum_label": "outperforming"
     },
@@ -2073,16 +2073,16 @@
       "sector_id": "capital_goods_infra",
       "name": "Bharat Heavy Electricals",
       "rel_nifty50": {
-        "1M": 5.853,
-        "3M": -6.8277,
-        "YTD": 57.6289,
-        "1Y": 65.6706
+        "1M": 8.9092,
+        "3M": -0.8865,
+        "YTD": 58.2621,
+        "1Y": 65.6255
       },
       "rel_nifty500": {
-        "1M": 5.7561,
-        "3M": -2.2348,
-        "YTD": 54.9808,
-        "1Y": 62.6494
+        "1M": 8.9901,
+        "3M": 3.7993,
+        "YTD": 55.8186,
+        "1Y": 63.11
       },
       "momentum_label": "mixed"
     },
@@ -2090,16 +2090,16 @@
       "sector_id": "capital_goods_infra",
       "name": "Thermax",
       "rel_nifty50": {
-        "1M": -1.5592,
-        "3M": -34.3821,
-        "YTD": -10.4892,
-        "1Y": -5.1948
+        "1M": -0.7543,
+        "3M": -30.9993,
+        "YTD": -9.2779,
+        "1Y": -7.465
       },
       "rel_nifty500": {
-        "1M": -1.6561,
-        "3M": -29.7892,
-        "YTD": -13.1373,
-        "1Y": -8.216
+        "1M": -0.6734,
+        "3M": -26.3135,
+        "YTD": -11.7214,
+        "1Y": -9.9805
       },
       "momentum_label": "underperforming"
     },
@@ -2107,16 +2107,16 @@
       "sector_id": "capital_goods_infra",
       "name": "Cummins India",
       "rel_nifty50": {
-        "1M": 4.168,
-        "3M": -26.8345,
-        "YTD": -3.3044,
-        "1Y": -2.7186
+        "1M": 4.3913,
+        "3M": -24.7619,
+        "YTD": -2.2995,
+        "1Y": -1.1793
       },
       "rel_nifty500": {
-        "1M": 4.0711,
-        "3M": -22.2416,
-        "YTD": -5.9525,
-        "1Y": -5.7398
+        "1M": 4.4722,
+        "3M": -20.0761,
+        "YTD": -4.743,
+        "1Y": -3.6948
       },
       "momentum_label": "mixed"
     },
@@ -2124,16 +2124,16 @@
       "sector_id": "capital_goods_infra",
       "name": "Polycab India",
       "rel_nifty50": {
-        "1M": -5.4964,
-        "3M": -19.6693,
-        "YTD": -1.5487,
-        "1Y": 5.3091
+        "1M": -4.3701,
+        "3M": -24.9311,
+        "YTD": -4.3505,
+        "1Y": -3.8527
       },
       "rel_nifty500": {
-        "1M": -5.5933,
-        "3M": -15.0764,
-        "YTD": -4.1968,
-        "1Y": 2.2879
+        "1M": -4.2892,
+        "3M": -20.2453,
+        "YTD": -6.794,
+        "1Y": -6.3682
       },
       "momentum_label": "underperforming"
     },
@@ -2141,16 +2141,16 @@
       "sector_id": "capital_goods_infra",
       "name": "KEI Industries",
       "rel_nifty50": {
-        "1M": -4.2232,
-        "3M": -31.8895,
-        "YTD": -17.7368,
-        "1Y": -10.5566
+        "1M": -7.0467,
+        "3M": -33.643,
+        "YTD": -18.6632,
+        "1Y": -16.809
       },
       "rel_nifty500": {
-        "1M": -4.3201,
-        "3M": -27.2966,
-        "YTD": -20.3849,
-        "1Y": -13.5778
+        "1M": -6.9658,
+        "3M": -28.9572,
+        "YTD": -21.1067,
+        "1Y": -19.3245
       },
       "momentum_label": "underperforming"
     },
@@ -2158,16 +2158,16 @@
       "sector_id": "capital_goods_infra",
       "name": "CG Power and Industrial Solutions",
       "rel_nifty50": {
-        "1M": -0.5937,
-        "3M": -20.2932,
-        "YTD": 27.3237,
-        "1Y": 21.5217
+        "1M": -1.3332,
+        "3M": -21.8843,
+        "YTD": 25.2597,
+        "1Y": 20.9993
       },
       "rel_nifty500": {
-        "1M": -0.6906,
-        "3M": -15.7003,
-        "YTD": 24.6756,
-        "1Y": 18.5005
+        "1M": -1.2523,
+        "3M": -17.1985,
+        "YTD": 22.8162,
+        "1Y": 18.4838
       },
       "momentum_label": "underperforming"
     },
@@ -2175,16 +2175,16 @@
       "sector_id": "capital_goods_infra",
       "name": "Kaynes Technology India",
       "rel_nifty50": {
-        "1M": -10.9052,
-        "3M": -35.5264,
-        "YTD": -31.8386,
-        "1Y": -34.7946
+        "1M": -3.2868,
+        "3M": -32.4236,
+        "YTD": -27.992,
+        "1Y": -30.9274
       },
       "rel_nifty500": {
-        "1M": -11.0021,
-        "3M": -30.9335,
-        "YTD": -34.4867,
-        "1Y": -37.8158
+        "1M": -3.2059,
+        "3M": -27.7378,
+        "YTD": -30.4355,
+        "1Y": -33.4429
       },
       "momentum_label": "underperforming"
     },
@@ -2192,33 +2192,33 @@
       "sector_id": "realty_consumer_disc",
       "name": "DLF",
       "rel_nifty50": {
-        "1M": 1.7708,
-        "3M": 12.8663,
-        "YTD": 16.2935,
-        "1Y": 17.1178
+        "1M": -1.6031,
+        "3M": 6.615,
+        "YTD": 16.0116,
+        "1Y": 15.4274
       },
       "rel_nifty500": {
-        "1M": 1.6739,
-        "3M": 17.4592,
-        "YTD": 13.6454,
-        "1Y": 14.0966
+        "1M": -1.5222,
+        "3M": 11.3008,
+        "YTD": 13.5681,
+        "1Y": 12.9119
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "GODREJPROP.NS": {
       "sector_id": "realty_consumer_disc",
       "name": "Godrej Properties",
       "rel_nifty50": {
-        "1M": -3.7365,
-        "3M": -1.1207,
-        "YTD": -6.8665,
-        "1Y": -7.4188
+        "1M": -7.1631,
+        "3M": -3.1038,
+        "YTD": -8.363,
+        "1Y": -7.9744
       },
       "rel_nifty500": {
-        "1M": -3.8334,
-        "3M": 3.4722,
-        "YTD": -9.5146,
-        "1Y": -10.44
+        "1M": -7.0822,
+        "3M": 1.582,
+        "YTD": -10.8065,
+        "1Y": -10.4899
       },
       "momentum_label": "underperforming"
     },
@@ -2226,16 +2226,16 @@
       "sector_id": "realty_consumer_disc",
       "name": "Oberoi Realty",
       "rel_nifty50": {
-        "1M": -0.2093,
-        "3M": -3.8095,
-        "YTD": 10.8033,
-        "1Y": 15.3752
+        "1M": -5.1031,
+        "3M": -13.8318,
+        "YTD": 7.0924,
+        "1Y": 8.5342
       },
       "rel_nifty500": {
-        "1M": -0.3062,
-        "3M": 0.7834,
-        "YTD": 8.1552,
-        "1Y": 12.354
+        "1M": -5.0222,
+        "3M": -9.146,
+        "YTD": 4.6489,
+        "1Y": 6.0187
       },
       "momentum_label": "underperforming"
     },
@@ -2243,16 +2243,16 @@
       "sector_id": "realty_consumer_disc",
       "name": "Prestige Estates Projects",
       "rel_nifty50": {
-        "1M": -1.5468,
-        "3M": 7.7675,
-        "YTD": 7.5086,
-        "1Y": 6.0294
+        "1M": -1.5822,
+        "3M": 2.6367,
+        "YTD": 6.5295,
+        "1Y": 5.6262
       },
       "rel_nifty500": {
-        "1M": -1.6437,
-        "3M": 12.3604,
-        "YTD": 4.8605,
-        "1Y": 3.0082
+        "1M": -1.5013,
+        "3M": 7.3225,
+        "YTD": 4.086,
+        "1Y": 3.1107
       },
       "momentum_label": "mixed"
     },
@@ -2260,67 +2260,67 @@
       "sector_id": "realty_consumer_disc",
       "name": "Brigade Enterprises",
       "rel_nifty50": {
-        "1M": 5.3128,
-        "3M": -13.3441,
-        "YTD": -8.9721,
-        "1Y": -6.4227
+        "1M": -6.2943,
+        "3M": -19.9655,
+        "YTD": -15.8754,
+        "1Y": -14.3161
       },
       "rel_nifty500": {
-        "1M": 5.2159,
-        "3M": -8.7512,
-        "YTD": -11.6202,
-        "1Y": -9.4439
+        "1M": -6.2134,
+        "3M": -15.2797,
+        "YTD": -18.3189,
+        "1Y": -16.8316
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "TITAN.NS": {
       "sector_id": "realty_consumer_disc",
       "name": "Titan Company",
       "rel_nifty50": {
-        "1M": -1.6723,
-        "3M": -13.0356,
-        "YTD": 16.7445,
-        "1Y": 19.3021
+        "1M": 2.3245,
+        "3M": -10.7833,
+        "YTD": 21.259,
+        "1Y": 25.4664
       },
       "rel_nifty500": {
-        "1M": -1.7692,
-        "3M": -8.4427,
-        "YTD": 14.0964,
-        "1Y": 16.2809
+        "1M": 2.4054,
+        "3M": -6.0975,
+        "YTD": 18.8155,
+        "1Y": 22.9509
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "TRENT.NS": {
       "sector_id": "realty_consumer_disc",
       "name": "Trent",
       "rel_nifty50": {
-        "1M": -1.7994,
-        "3M": 2.9658,
-        "YTD": 13.151,
-        "1Y": -20.3603
+        "1M": 0.3667,
+        "3M": 9.3118,
+        "YTD": 15.3921,
+        "1Y": -21.8483
       },
       "rel_nifty500": {
-        "1M": -1.8963,
-        "3M": 7.5587,
-        "YTD": 10.5029,
-        "1Y": -23.3815
+        "1M": 0.4476,
+        "3M": 13.9976,
+        "YTD": 12.9486,
+        "1Y": -24.3638
       },
-      "momentum_label": "mixed"
+      "momentum_label": "outperforming"
     },
     "PAGEIND.NS": {
       "sector_id": "realty_consumer_disc",
       "name": "Page Industries",
       "rel_nifty50": {
-        "1M": -3.9133,
-        "3M": -23.0961,
-        "YTD": -12.8213,
-        "1Y": -15.0561
+        "1M": -1.7202,
+        "3M": -30.9474,
+        "YTD": -13.9267,
+        "1Y": -16.1137
       },
       "rel_nifty500": {
-        "1M": -4.0102,
-        "3M": -18.5032,
-        "YTD": -15.4694,
-        "1Y": -18.0773
+        "1M": -1.6393,
+        "3M": -26.2616,
+        "YTD": -16.3702,
+        "1Y": -18.6292
       },
       "momentum_label": "underperforming"
     },
@@ -2328,33 +2328,33 @@
       "sector_id": "realty_consumer_disc",
       "name": "InterGlobe Aviation",
       "rel_nifty50": {
-        "1M": -0.4805,
-        "3M": 3.2518,
-        "YTD": 10.8248,
-        "1Y": 9.4563
+        "1M": -3.7645,
+        "3M": -1.2296,
+        "YTD": 7.0208,
+        "1Y": 7.5961
       },
       "rel_nifty500": {
-        "1M": -0.5774,
-        "3M": 7.8447,
-        "YTD": 8.1767,
-        "1Y": 6.4351
+        "1M": -3.6836,
+        "3M": 3.4562,
+        "YTD": 4.5773,
+        "1Y": 5.0806
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "KALYANKJIL.NS": {
       "sector_id": "realty_consumer_disc",
       "name": "Kalyan Jewellers India",
       "rel_nifty50": {
-        "1M": 9.6772,
-        "3M": 14.5366,
-        "YTD": 51.4954,
-        "1Y": 54.4838
+        "1M": 10.1369,
+        "3M": 15.4382,
+        "YTD": 51.454,
+        "1Y": 50.5253
       },
       "rel_nifty500": {
-        "1M": 9.5803,
-        "3M": 19.1295,
-        "YTD": 48.8473,
-        "1Y": 51.4626
+        "1M": 10.2178,
+        "3M": 20.124,
+        "YTD": 49.0105,
+        "1Y": 48.0098
       },
       "momentum_label": "outperforming"
     },
@@ -2362,16 +2362,16 @@
       "sector_id": "realty_consumer_disc",
       "name": "Avenue Supermarts",
       "rel_nifty50": {
-        "1M": 0.7332,
-        "3M": -15.4543,
-        "YTD": -2.7903,
-        "1Y": -5.0979
+        "1M": 0.9956,
+        "3M": -19.053,
+        "YTD": -4.3862,
+        "1Y": -6.4454
       },
       "rel_nifty500": {
-        "1M": 0.6363,
-        "3M": -10.8614,
-        "YTD": -5.4384,
-        "1Y": -8.1191
+        "1M": 1.0765,
+        "3M": -14.3672,
+        "YTD": -6.8297,
+        "1Y": -8.9609
       },
       "momentum_label": "mixed"
     },
@@ -2379,16 +2379,16 @@
       "sector_id": "realty_consumer_disc",
       "name": "Jubilant FoodWorks",
       "rel_nifty50": {
-        "1M": -2.1013,
-        "3M": -21.2822,
-        "YTD": -21.2071,
-        "1Y": -22.5941
+        "1M": -1.7577,
+        "3M": -23.4896,
+        "YTD": -22.1234,
+        "1Y": -23.529
       },
       "rel_nifty500": {
-        "1M": -2.1982,
-        "3M": -16.6893,
-        "YTD": -23.8552,
-        "1Y": -25.6153
+        "1M": -1.6768,
+        "3M": -18.8038,
+        "YTD": -24.5669,
+        "1Y": -26.0445
       },
       "momentum_label": "underperforming"
     }
@@ -2397,400 +2397,400 @@
     "ETERNAL.NS": {
       "name": "Eternal (formerly Zomato)",
       "rel_nifty50": {
-        "1M": 10.1059,
-        "3M": 15.3128,
-        "YTD": 46.1547,
-        "1Y": 44.4107
+        "1M": 12.7145,
+        "3M": 11.7421,
+        "YTD": 46.7764,
+        "1Y": 46.2311
       },
       "rel_nifty500": {
-        "1M": 10.009,
-        "3M": 19.9057,
-        "YTD": 43.5066,
-        "1Y": 41.3895
+        "1M": 12.7954,
+        "3M": 16.4279,
+        "YTD": 44.3329,
+        "1Y": 43.7156
       },
       "momentum_label": "outperforming"
     },
     "SWIGGY.NS": {
       "name": "Swiggy",
       "rel_nifty50": {
-        "1M": 16.0278,
-        "3M": -32.1958,
-        "YTD": -43.8838,
-        "1Y": -47.8003
+        "1M": 16.6376,
+        "3M": -32.6165,
+        "YTD": -43.9793,
+        "1Y": -45.2277
       },
       "rel_nifty500": {
-        "1M": 15.9309,
-        "3M": -27.6029,
-        "YTD": -46.5319,
-        "1Y": -50.8215
+        "1M": 16.7185,
+        "3M": -27.9307,
+        "YTD": -46.4228,
+        "1Y": -47.7432
       },
       "momentum_label": "mixed"
     },
     "NYKAA.NS": {
       "name": "FSN E-Commerce Ventures (Nykaa)",
       "rel_nifty50": {
-        "1M": 7.3907,
-        "3M": 5.708,
-        "YTD": 46.4717,
-        "1Y": 58.0592
+        "1M": 5.5253,
+        "3M": 2.4497,
+        "YTD": 44.705,
+        "1Y": 48.964
       },
       "rel_nifty500": {
-        "1M": 7.2938,
-        "3M": 10.3009,
-        "YTD": 43.8236,
-        "1Y": 55.038
+        "1M": 5.6062,
+        "3M": 7.1355,
+        "YTD": 42.2615,
+        "1Y": 46.4485
       },
       "momentum_label": "outperforming"
     },
     "DELHIVERY.NS": {
       "name": "Delhivery",
       "rel_nifty50": {
-        "1M": 3.177,
-        "3M": 0.2404,
-        "YTD": 19.5967,
-        "1Y": 17.8218
+        "1M": 0.7437,
+        "3M": -1.9083,
+        "YTD": 17.9283,
+        "1Y": 16.3595
       },
       "rel_nifty500": {
-        "1M": 3.0801,
-        "3M": 4.8333,
-        "YTD": 16.9486,
-        "1Y": 14.8006
+        "1M": 0.8246,
+        "3M": 2.7775,
+        "YTD": 15.4848,
+        "1Y": 13.844
       },
-      "momentum_label": "outperforming"
+      "momentum_label": "mixed"
     },
     "PAYTM.NS": {
       "name": "One 97 Communications (Paytm)",
       "rel_nifty50": {
-        "1M": -14.7299,
-        "3M": -16.0004,
-        "YTD": 30.1735,
-        "1Y": 31.253
+        "1M": -6.6377,
+        "3M": -16.7878,
+        "YTD": 28.0321,
+        "1Y": 24.9086
       },
       "rel_nifty500": {
-        "1M": -14.8268,
-        "3M": -11.4075,
-        "YTD": 27.5254,
-        "1Y": 28.2318
+        "1M": -6.5568,
+        "3M": -12.102,
+        "YTD": 25.5886,
+        "1Y": 22.3931
       },
       "momentum_label": "underperforming"
     },
     "POLICYBZR.NS": {
       "name": "PB Fintech (Policybazaar)",
       "rel_nifty50": {
-        "1M": 17.4129,
-        "3M": -39.2913,
-        "YTD": -29.9552,
-        "1Y": -32.284
+        "1M": 12.8983,
+        "3M": -8.0071,
+        "YTD": -28.7617,
+        "1Y": -32.695
       },
       "rel_nifty500": {
-        "1M": 17.316,
-        "3M": -34.6984,
-        "YTD": -32.6033,
-        "1Y": -35.3052
+        "1M": 12.9792,
+        "3M": -3.3213,
+        "YTD": -31.2052,
+        "1Y": -35.2105
       },
       "momentum_label": "mixed"
     },
     "NAUKRI.NS": {
       "name": "Info Edge India",
       "rel_nifty50": {
-        "1M": 5.4096,
-        "3M": -11.0667,
-        "YTD": -5.8963,
-        "1Y": -6.6586
+        "1M": 0.3321,
+        "3M": -12.5389,
+        "YTD": -8.0752,
+        "1Y": -9.7708
       },
       "rel_nifty500": {
-        "1M": 5.3127,
-        "3M": -6.4738,
-        "YTD": -8.5444,
-        "1Y": -9.6798
+        "1M": 0.413,
+        "3M": -7.8531,
+        "YTD": -10.5187,
+        "1Y": -12.2863
       },
       "momentum_label": "mixed"
     },
     "INDIAMART.NS": {
       "name": "IndiaMART InterMESH",
       "rel_nifty50": {
-        "1M": -4.2693,
-        "3M": -18.2519,
-        "YTD": -29.4072,
-        "1Y": -32.799
+        "1M": -6.2556,
+        "3M": -21.2224,
+        "YTD": -30.7833,
+        "1Y": -31.8811
       },
       "rel_nifty500": {
-        "1M": -4.3662,
-        "3M": -13.659,
-        "YTD": -32.0553,
-        "1Y": -35.8202
+        "1M": -6.1747,
+        "3M": -16.5366,
+        "YTD": -33.2268,
+        "1Y": -34.3966
       },
       "momentum_label": "underperforming"
     },
     "CARTRADE.NS": {
       "name": "CarTrade Tech",
       "rel_nifty50": {
-        "1M": -3.0609,
-        "3M": -23.2049,
-        "YTD": -6.5017,
-        "1Y": -2.9292
+        "1M": -10.2567,
+        "3M": -31.7953,
+        "YTD": -14.0473,
+        "1Y": -12.8637
       },
       "rel_nifty500": {
-        "1M": -3.1578,
-        "3M": -18.612,
-        "YTD": -9.1498,
-        "1Y": -5.9504
+        "1M": -10.1758,
+        "3M": -27.1095,
+        "YTD": -16.4908,
+        "1Y": -15.3792
       },
       "momentum_label": "underperforming"
     },
     "FIRSTCRY.NS": {
       "name": "Brainbees Solutions (FirstCry)",
       "rel_nifty50": {
-        "1M": -10.5171,
-        "3M": -16.9883,
-        "YTD": -42.4981,
-        "1Y": -45.7688
+        "1M": 2.1403,
+        "3M": -13.9397,
+        "YTD": -36.8162,
+        "1Y": -38.78
       },
       "rel_nifty500": {
-        "1M": -10.614,
-        "3M": -12.3954,
-        "YTD": -45.1462,
-        "1Y": -48.79
+        "1M": 2.2212,
+        "3M": -9.2539,
+        "YTD": -39.2597,
+        "1Y": -41.2955
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "OLAELEC.NS": {
       "name": "Ola Electric Mobility",
       "rel_nifty50": {
-        "1M": -9.9647,
-        "3M": -27.8182,
-        "YTD": -18.4973,
-        "1Y": -3.7577
+        "1M": -10.6438,
+        "3M": -42.4457,
+        "YTD": -20.5679,
+        "1Y": -15.9117
       },
       "rel_nifty500": {
-        "1M": -10.0616,
-        "3M": -23.2253,
-        "YTD": -21.1454,
-        "1Y": -6.7789
+        "1M": -10.5629,
+        "3M": -37.7599,
+        "YTD": -23.0114,
+        "1Y": -18.4272
       },
       "momentum_label": "underperforming"
     },
     "ATHERENERG.NS": {
       "name": "Ather Energy",
       "rel_nifty50": {
-        "1M": 13.7434,
-        "3M": 23.9489,
-        "YTD": 199.5134,
-        "1Y": 232.2522
+        "1M": 9.4385,
+        "3M": 34.522,
+        "YTD": 195.8787,
+        "1Y": 202.6519
       },
       "rel_nifty500": {
-        "1M": 13.6465,
-        "3M": 28.5418,
-        "YTD": 196.8653,
-        "1Y": 229.231
+        "1M": 9.5194,
+        "3M": 39.2078,
+        "YTD": 193.4352,
+        "1Y": 200.1364
       },
       "momentum_label": "outperforming"
     },
     "HONASA.NS": {
       "name": "Honasa Consumer",
       "rel_nifty50": {
-        "1M": 7.1291,
-        "3M": 9.1375,
-        "YTD": 103.397,
-        "1Y": 121.644
+        "1M": 6.8688,
+        "3M": 12.0372,
+        "YTD": 106.1865,
+        "1Y": 112.3623
       },
       "rel_nifty500": {
-        "1M": 7.0322,
-        "3M": 13.7304,
-        "YTD": 100.7489,
-        "1Y": 118.6228
+        "1M": 6.9497,
+        "3M": 16.723,
+        "YTD": 103.743,
+        "1Y": 109.8468
       },
       "momentum_label": "outperforming"
     },
     "IXIGO.NS": {
       "name": "Le Travenues Technology (ixigo)",
       "rel_nifty50": {
-        "1M": -11.4177,
-        "3M": -13.4151,
-        "YTD": -31.8329,
-        "1Y": -36.2539
+        "1M": -7.6552,
+        "3M": -13.0288,
+        "YTD": -32.8011,
+        "1Y": -38.4528
       },
       "rel_nifty500": {
-        "1M": -11.5146,
-        "3M": -8.8222,
-        "YTD": -34.481,
-        "1Y": -39.2751
+        "1M": -7.5743,
+        "3M": -8.343,
+        "YTD": -35.2446,
+        "1Y": -40.9683
       },
       "momentum_label": "underperforming"
     },
     "BLACKBUCK.NS": {
       "name": "Zinka Logistics Solutions (BlackBuck)",
       "rel_nifty50": {
-        "1M": -5.3139,
-        "3M": -25.9271,
-        "YTD": -22.0022,
-        "1Y": -17.3387
+        "1M": 2.5595,
+        "3M": -21.3352,
+        "YTD": -19.0874,
+        "1Y": -18.6585
       },
       "rel_nifty500": {
-        "1M": -5.4108,
-        "3M": -21.3342,
-        "YTD": -24.6503,
-        "1Y": -20.3599
+        "1M": 2.6404,
+        "3M": -16.6494,
+        "YTD": -21.5309,
+        "1Y": -21.174
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "GODIGIT.NS": {
       "name": "Go Digit General Insurance",
       "rel_nifty50": {
-        "1M": 0.5541,
-        "3M": -12.18,
-        "YTD": -26.1839,
-        "1Y": -27.6014
+        "1M": 6.4163,
+        "3M": -9.1746,
+        "YTD": -24.1959,
+        "1Y": -24.4313
       },
       "rel_nifty500": {
-        "1M": 0.4572,
-        "3M": -7.5871,
-        "YTD": -28.832,
-        "1Y": -30.6226
+        "1M": 6.4972,
+        "3M": -4.4888,
+        "YTD": -26.6394,
+        "1Y": -26.9468
       },
       "momentum_label": "mixed"
     },
     "MOBIKWIK.NS": {
       "name": "One MobiKwik Systems",
       "rel_nifty50": {
-        "1M": -5.8484,
-        "3M": 0.8919,
-        "YTD": -2.4743,
-        "1Y": -4.2256
+        "1M": -1.4837,
+        "3M": -7.2736,
+        "YTD": -6.0244,
+        "1Y": -7.5599
       },
       "rel_nifty500": {
-        "1M": -5.9453,
-        "3M": 5.4848,
-        "YTD": -5.1224,
-        "1Y": -7.2468
+        "1M": -1.4028,
+        "3M": -2.5878,
+        "YTD": -8.4679,
+        "1Y": -10.0754
       },
-      "momentum_label": "mixed"
+      "momentum_label": "underperforming"
     },
     "AFFLE.NS": {
       "name": "Affle India",
       "rel_nifty50": {
-        "1M": -10.8292,
-        "3M": -20.0944,
-        "YTD": -17.2909,
-        "1Y": -13.3539
+        "1M": -5.7456,
+        "3M": -13.9463,
+        "YTD": -11.4004,
+        "1Y": -11.3786
       },
       "rel_nifty500": {
-        "1M": -10.9261,
-        "3M": -15.5015,
-        "YTD": -19.939,
-        "1Y": -16.3751
+        "1M": -5.6647,
+        "3M": -9.2605,
+        "YTD": -13.8439,
+        "1Y": -13.8941
       },
       "momentum_label": "underperforming"
     },
     "EASEMYTRIP.NS": {
       "name": "Easy Trip Planners",
       "rel_nifty50": {
-        "1M": -5.2707,
-        "3M": -2.9118,
-        "YTD": -14.4339,
-        "1Y": -18.3472
+        "1M": 0.2732,
+        "3M": -6.8555,
+        "YTD": -15.709,
+        "1Y": -17.8678
       },
       "rel_nifty500": {
-        "1M": -5.3676,
-        "3M": 1.6811,
-        "YTD": -17.082,
-        "1Y": -21.3684
+        "1M": 0.3541,
+        "3M": -2.1697,
+        "YTD": -18.1525,
+        "1Y": -20.3833
       },
-      "momentum_label": "underperforming"
+      "momentum_label": "mixed"
     },
     "YATRA.NS": {
       "name": "Yatra Online",
       "rel_nifty50": {
-        "1M": 9.8796,
-        "3M": -13.3324,
-        "YTD": -40.7057,
-        "1Y": -41.9182
+        "1M": 18.756,
+        "3M": -12.6654,
+        "YTD": -38.7417,
+        "1Y": -39.8785
       },
       "rel_nifty500": {
-        "1M": 9.7827,
-        "3M": -8.7395,
-        "YTD": -43.3538,
-        "1Y": -44.9394
+        "1M": 18.8369,
+        "3M": -7.9796,
+        "YTD": -41.1852,
+        "1Y": -42.394
       },
       "momentum_label": "mixed"
     },
     "MAPMYINDIA.NS": {
       "name": "C.E. Info Systems (MapmyIndia)",
       "rel_nifty50": {
-        "1M": -11.9068,
-        "3M": -24.9133,
-        "YTD": -54.0782,
-        "1Y": -53.4911
+        "1M": -3.5003,
+        "3M": -19.6334,
+        "YTD": -50.7897,
+        "1Y": -50.0021
       },
       "rel_nifty500": {
-        "1M": -12.0037,
-        "3M": -20.3204,
-        "YTD": -56.7263,
-        "1Y": -56.5123
+        "1M": -3.4194,
+        "3M": -14.9476,
+        "YTD": -53.2332,
+        "1Y": -52.5176
       },
       "momentum_label": "underperforming"
     },
     "TANLA.NS": {
       "name": "Tanla Platforms",
       "rel_nifty50": {
-        "1M": -18.8312,
-        "3M": 8.4373,
-        "YTD": 12.9453,
-        "1Y": 3.2081
+        "1M": -20.7848,
+        "3M": 0.1081,
+        "YTD": 6.3628,
+        "1Y": 1.4508
       },
       "rel_nifty500": {
-        "1M": -18.9281,
-        "3M": 13.0302,
-        "YTD": 10.2972,
-        "1Y": 0.1869
+        "1M": -20.7039,
+        "3M": 4.7939,
+        "YTD": 3.9193,
+        "1Y": -1.0647
       },
       "momentum_label": "mixed"
     },
     "ROUTE.NS": {
       "name": "Route Mobile",
       "rel_nifty50": {
-        "1M": -3.1716,
-        "3M": -23.1958,
-        "YTD": -36.8341,
-        "1Y": -36.6799
+        "1M": -0.7112,
+        "3M": -20.7922,
+        "YTD": -37.4472,
+        "1Y": -38.2902
       },
       "rel_nifty500": {
-        "1M": -3.2685,
-        "3M": -18.6029,
-        "YTD": -39.4822,
-        "1Y": -39.7011
+        "1M": -0.6303,
+        "3M": -16.1064,
+        "YTD": -39.8907,
+        "1Y": -40.8057
       },
       "momentum_label": "underperforming"
     },
     "INTELLECT.NS": {
       "name": "Intellect Design Arena",
       "rel_nifty50": {
-        "1M": -5.026,
-        "3M": -30.9387,
-        "YTD": -44.252,
-        "1Y": -49.5605
+        "1M": -16.66,
+        "3M": -34.3832,
+        "YTD": -45.9883,
+        "1Y": -49.139
       },
       "rel_nifty500": {
-        "1M": -5.1229,
-        "3M": -26.3458,
-        "YTD": -46.9001,
-        "1Y": -52.5817
+        "1M": -16.5791,
+        "3M": -29.6974,
+        "YTD": -48.4318,
+        "1Y": -51.6545
       },
       "momentum_label": "underperforming"
     },
     "LATENTVIEW.NS": {
       "name": "Latent View Analytics",
       "rel_nifty50": {
-        "1M": -5.4391,
-        "3M": -38.3022,
-        "YTD": -58.0541,
-        "1Y": -61.6033
+        "1M": -7.9786,
+        "3M": -35.8977,
+        "YTD": -56.9334,
+        "1Y": -57.6957
       },
       "rel_nifty500": {
-        "1M": -5.536,
-        "3M": -33.7093,
-        "YTD": -60.7022,
-        "1Y": -64.6245
+        "1M": -7.8977,
+        "3M": -31.2119,
+        "YTD": -59.3769,
+        "1Y": -60.2112
       },
       "momentum_label": "underperforming"
     }
